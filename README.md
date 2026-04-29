@@ -1,6 +1,5 @@
-# EventFreeka — Kit UI · Molécules & Organismes
+# EventFreeka - Kit UI · Molécules & Organismes
 
-> Projet réalisé dans le cadre de la formation **The Hacking Project** — Semaine 8, Jour 2.
 > Kit UI complet basé sur **Bootstrap 5 + Bootswatch Flatly**, conçu pour l'application de découverte d'événements **EventFreeka**.
 
 ---
@@ -43,10 +42,10 @@ eventfreeka-atomic-design/
 | [Bootstrap 5](https://getbootstrap.com/) | 5.3.3 | Framework CSS de base |
 | [Bootswatch Flatly](https://bootswatch.com/flatly/) | 5.3.3 | Thème Bootstrap personnalisé |
 | [Bootstrap Icons](https://icons.getbootstrap.com/) | 1.11.3 | Bibliothèque d'icônes |
-| [Google Fonts — Poppins](https://fonts.google.com/specimen/Poppins) | — | Police principale |
-| CSS3 custom | — | Styles et variables spécifiques EventFreeka |
+| [Google Fonts - Poppins](https://fonts.google.com/specimen/Poppins) | - | Police principale |
+| CSS3 custom | - | Styles et variables spécifiques EventFreeka |
 
-> Tous les fichiers JS/CSS tiers sont chargés via **CDN** — aucune installation npm requise.
+> Tous les fichiers JS/CSS tiers sont chargés via **CDN** - aucune installation npm requise.
 
 ---
 
@@ -75,14 +74,14 @@ eventfreeka-atomic-design/
 
 ## Comment exécuter le projet avec VS Code
 
-### Étape 1 — Cloner le repository
+### Étape 1 - Cloner le repository
 
 ```bash
 git clone https://github.com/VOTRE-USERNAME/eventfreeka-atomic-design.git
 cd eventfreeka-atomic-design
 ```
 
-### Étape 2 — Ouvrir dans VS Code
+### Étape 2 - Ouvrir dans VS Code
 
 ```bash
 code .
@@ -90,16 +89,16 @@ code .
 
 Ou : **Fichier → Ouvrir le dossier** → sélectionner le dossier du projet.
 
-### Étape 3 — Lancer avec Live Server
+### Étape 3 - Lancer avec Live Server
 
 1. Installer l'extension **Live Server** (voir section Extensions ci-dessous)
 2. Clic droit sur `index.html` dans l'explorateur de fichiers
 3. Sélectionner **"Open with Live Server"**
 4. Le navigateur s'ouvre automatiquement sur `http://127.0.0.1:5500/index.html`
 
-> **Live Server** recharge automatiquement la page à chaque sauvegarde — pas besoin de rafraîchir manuellement.
+> **Live Server** recharge automatiquement la page à chaque sauvegarde - pas besoin de rafraîchir manuellement.
 
-### Étape 4 — Navigation dans le kit
+### Étape 4 - Navigation dans le kit
 
 - La page `index.html` liste tous les composants avec des liens cliquables
 - Chaque page de composant possède un lien **"Retour au kit UI"** pour revenir à l'index
@@ -114,7 +113,7 @@ Installez ces extensions avant de travailler sur le projet (**Ctrl+Shift+X** pou
 
 | Extension | ID | Utilité |
 |---|---|---|
-| **Live Server** | `ritwickdey.liveserver` | Lance un serveur local avec hot-reload — **indispensable** pour prévisualiser les pages |
+| **Live Server** | `ritwickdey.liveserver` | Lance un serveur local avec hot-reload - **indispensable** pour prévisualiser les pages |
 | **Prettier** | `esbenp.prettier-vscode` | Formate automatiquement le HTML et CSS à la sauvegarde |
 | **HTML CSS Support** | `ecmel.vscode-html-css` | Autocomplétion des classes CSS dans les fichiers HTML |
 | **Auto Rename Tag** | `formulahendry.auto-rename-tag` | Renomme automatiquement la balise fermante quand on modifie la balise ouvrante |
@@ -169,7 +168,7 @@ git init
 git add .
 
 # Premier commit
-git commit -m "Initial commit — EventFreeka UI Kit : molécules et organismes"
+git commit -m "Initial commit - EventFreeka UI Kit : molécules et organismes"
 
 # Lier au repository GitHub (remplacer VOTRE-USERNAME)
 git remote add origin https://github.com/VOTRE-USERNAME/eventfreeka-atomic-design.git
@@ -180,9 +179,9 @@ git push -u origin main
 
 ---
 
-## Auteur
+## Licence
 
-Projet réalisé dans le cadre de la formation **The Hacking Project** — Semaine 8, Jour 2.
+Projet réalisé dans le cadre de la formation **The Hacking Project** - Semaine 8, Jour 2.
 
 ---
 
