@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 -->
+  <meta charset="UTF-8">
+  <!-- Viewport responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre de la page -->
+  <title>EventFreeka — Bannières (Molécule)</title>
+  <!-- Thème Bootswatch Flatly -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Styles personnalisés -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar de navigation du kit -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary ef-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Event<span>Freeka</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navKit" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navKit">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid me-1"></i>Kit UI</a></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm px-3" href="authentification_form.html">Connexion</a></li>
+          <li class="nav-item"><a class="btn btn-success btn-sm px-3" href="authentification_form.html">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================ -->
+  <!-- MOLÉCULE 1 : GRANDE BANNIÈRE HERO (page d'accueil)          -->
+  <!-- Contient : image BG, overlay, titre, paragraphe, CTA        -->
+  <!-- ============================================================ -->
+  <section class="ef-banner-hero">
+    <!-- Image d'arrière-plan semi-transparente -->
+    <div class="hero-bg"></div>
+    <!-- Overlay dégradé pour la lisibilité du texte -->
+    <div class="hero-overlay"></div>
+
+    <!-- Contenu textuel du hero -->
+    <div class="container hero-content">
+      <div class="row">
+        <!-- Texte sur 7 colonnes max pour lisibilité -->
+        <div class="col-lg-7 col-md-9">
+
+          <!-- Badge de catégorie au-dessus du titre -->
+          <span class="badge bg-success mb-3 px-3 py-2" style="font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;">
+            <i class="bi bi-lightning-charge-fill me-1"></i>Événements à la une
+          </span>
+
+          <!-- Titre principal : mot clé mis en accent -->
+          <h1>Vivez des <span>expériences</span><br>inoubliables près de chez vous</h1>
+
+          <!-- Paragraphe d'accroche -->
+          <p class="lead">
+            EventFreeka réunit les meilleurs concerts, expositions, festivals et événements
+            sportifs de votre région. Trouvez, réservez et vivez des moments uniques.
+          </p>
+
+          <!-- Boutons call-to-action (CTA) -->
+          <div class="d-flex flex-wrap gap-3">
+            <!-- CTA principal : explorer les événements -->
+            <a href="#" class="btn btn-success btn-lg px-4 fw-600">
+              <i class="bi bi-search me-2"></i>Explorer les événements
+            </a>
+            <!-- CTA secondaire : en savoir plus -->
+            <a href="#" class="btn btn-outline-light btn-lg px-4 fw-600">
+              <i class="bi bi-info-circle me-2"></i>En savoir plus
+            </a>
+          </div>
+
+          <!-- Statistiques rapides sous les CTA -->
+          <div class="d-flex flex-wrap gap-4 mt-4" style="font-size:0.9rem; opacity:0.85;">
+            <!-- Stat : nombre d'événements -->
+            <div>
+              <strong style="font-size:1.4rem; color:var(--ef-accent);">2 500+</strong>
+              <div>événements</div>
+            </div>
+            <!-- Stat : nombre de villes -->
+            <div>
+              <strong style="font-size:1.4rem; color:var(--ef-accent);">50+</strong>
+              <div>villes</div>
+            </div>
+            <!-- Stat : nombre d'utilisateurs -->
+            <div>
+              <strong style="font-size:1.4rem; color:var(--ef-accent);">180k</strong>
+              <div>utilisateurs</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Séparateur entre les deux bannières -->
+  <div class="py-4 bg-white text-center border-bottom">
+    <span class="badge bg-primary px-3 py-2" style="font-size:0.8rem;">
+      <i class="bi bi-arrow-down me-1"></i>Variante 2 — Petite bannière de page intérieure
+    </span>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- MOLÉCULE 2 : PETITE BANNIÈRE DE PAGE INTÉRIEURE             -->
+  <!-- Contient : image BG discrète, titre de page, breadcrumb     -->
+  <!-- ============================================================ -->
+  <section class="ef-banner-page">
+    <!-- Image de fond discrète (concerts) -->
+    <div class="page-bg" style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1400');"></div>
+
+    <!-- Contenu de la petite bannière -->
+    <div class="container page-content">
+      <!-- Titre de la page courante -->
+      <h2><i class="bi bi-calendar-event me-2" style="color:var(--ef-accent);"></i>Événements à Paris</h2>
+      <!-- Fil d'Ariane (breadcrumb) de navigation -->
+      <nav aria-label="Fil d'Ariane">
+        <ol class="breadcrumb mb-0">
+          <!-- Lien vers l'accueil -->
+          <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+          <!-- Lien vers la liste des événements -->
+          <li class="breadcrumb-item"><a href="#">Événements</a></li>
+          <!-- Page courante (non cliquable) -->
+          <li class="breadcrumb-item active" aria-current="page">Paris</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Deuxième exemple de petite bannière (variante couleur) -->
+  <section class="ef-banner-page" style="background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);">
+    <!-- Pas d'image de fond sur cette variante -->
+    <div class="container page-content">
+      <!-- Titre de la page : liste des participants -->
+      <h2><i class="bi bi-people me-2"></i>Participants à l'événement</h2>
+      <!-- Breadcrumb -->
+      <nav aria-label="Fil d'Ariane">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+          <li class="breadcrumb-item"><a href="#">Jazz Festival 2026</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Participants</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DOCUMENTATION DU COMPOSANT                                  -->
+  <!-- ============================================================ -->
+  <main class="container py-5">
+    <!-- Lien retour au kit UI -->
+    <a href="index.html" class="back-to-kit">
+      <i class="bi bi-arrow-left"></i>Retour au kit UI
+    </a>
+
+    <!-- En-tête de documentation -->
+    <span class="section-tag"><i class="bi bi-bounding-box"></i>Molécule</span>
+    <h1 class="section-title">Bannières</h1>
+    <p class="section-subtitle">
+      Deux types de bannière : la grande <strong>hero banner</strong> pour la page d'accueil,
+      et la <strong>bannière de page</strong> pour les pages intérieures.
+    </p>
+
+    <!-- Tableau comparatif des deux bannières -->
+    <div class="row g-4">
+      <!-- Bannière hero -->
+      <div class="col-md-6">
+        <div class="ef-resource-section">
+          <h6 class="fw-700 text-success mb-3"><i class="bi bi-1-circle me-2"></i>Hero Banner</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Image de fond plein écran + overlay</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Titre <code>h1</code> avec mot coloré</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Paragraphe d'accroche <code>.lead</code></li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>2 boutons CTA (principal + secondaire)</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Statistiques rapides</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Bannière page -->
+      <div class="col-md-6">
+        <div class="ef-resource-section">
+          <h6 class="fw-700 text-primary mb-3"><i class="bi bi-2-circle me-2"></i>Bannière de page</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Image de fond discrète (opacity réduite)</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Titre de la page <code>h2</code></li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Fil d'Ariane (breadcrumb)</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Hauteur réduite (~200px)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ef-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="fs-5 fw-bold text-white mb-2">Event<span class="text-success">Freeka</span></div>
+          <p class="small">La plateforme de référence pour les événements.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6"><h6>Navigation</h6><ul><li><a href="index.html">Accueil</a></li><li><a href="#">Événements</a></li><li><a href="#">Villes</a></li></ul></div>
+        <div class="col-lg-2 col-6"><h6>Mon compte</h6><ul><li><a href="authentification_form.html">Connexion</a></li><li><a href="authentification_form.html">Inscription</a></li></ul></div>
+        <div class="col-lg-4"><h6>Newsletter</h6><p class="small">Recevez les meilleurs événements chaque semaine.</p><div class="input-group"><input type="email" class="form-control form-control-sm" placeholder="votre@email.com"><button class="btn btn-success btn-sm">OK</button></div></div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2026 EventFreeka · Bootstrap 5 + Bootswatch Flatly</p></div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5 avec Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

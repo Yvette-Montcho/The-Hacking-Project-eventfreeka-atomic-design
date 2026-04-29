@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+<!-- Langue française pour l'accessibilité et le SEO -->
+
+<head>
+  <!-- Encodage UTF-8 pour les caractères spéciaux (accents, etc.) -->
+  <meta charset="UTF-8">
+  <!-- Configuration du viewport pour le responsive design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre affiché dans l'onglet du navigateur -->
+  <title>EventFreeka — Kit UI · Molécules & Organismes</title>
+  <!-- Feuille de style Bootstrap 5 avec le thème Bootswatch Flatly -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bibliothèque d'icônes Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Feuille de style personnalisée EventFreeka -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================ -->
+  <!-- NAVBAR — Barre de navigation principale                      -->
+  <!-- ============================================================ -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary ef-navbar">
+    <div class="container">
+      <!-- Logo cliquable qui ramène à la page d'accueil -->
+      <a class="navbar-brand" href="index.html">Event<span>Freeka</span></a>
+      <!-- Bouton hamburger pour les petits écrans -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Liens de navigation collapsibles -->
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <!-- Lien actif vers le kit UI -->
+          <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-grid-3x3-gap me-1"></i>Kit UI</a></li>
+          <!-- Lien vers les événements (placeholder) -->
+          <li class="nav-item"><a class="nav-link" href="#">Événements</a></li>
+          <!-- Lien vers les villes (placeholder) -->
+          <li class="nav-item"><a class="nav-link" href="#">Villes</a></li>
+          <!-- Bouton de connexion (outline) -->
+          <li class="nav-item ms-2">
+            <a class="btn btn-outline-light btn-sm px-3" href="authentification_form.html">Connexion</a>
+          </li>
+          <!-- Bouton d'inscription (rempli) -->
+          <li class="nav-item ms-1">
+            <a class="btn btn-success btn-sm px-3" href="authentification_form.html">S'inscrire</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================ -->
+  <!-- HERO DE L'INDEX — Présentation du kit UI                    -->
+  <!-- ============================================================ -->
+  <section class="ef-banner-hero">
+    <!-- Image d'arrière-plan semi-transparente -->
+    <div class="hero-bg"></div>
+    <!-- Overlay dégradé pour lisibilité du texte -->
+    <div class="hero-overlay"></div>
+    <!-- Contenu principal du hero -->
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <!-- Texte principal : 7 colonnes sur grand écran -->
+        <div class="col-lg-7">
+          <!-- Badge de catégorie -->
+          <span class="badge bg-success mb-3 px-3 py-2" style="font-size:0.75rem; letter-spacing:0.08em;">
+            <i class="bi bi-layers me-1"></i> KIT UI — ATOME DESIGN
+          </span>
+          <!-- Titre principal avec mot accent coloré -->
+          <h1>Molécules & Organismes <span>EventFreeka</span></h1>
+          <!-- Description du kit UI -->
+          <p class="lead">
+            Un kit UI complet basé sur Bootstrap 5 + Bootswatch Flatly, conçu pour l'application
+            de découverte d'événements <strong>EventFreeka</strong>. Chaque composant est documenté,
+            commenté et prêt à être intégré.
+          </p>
+          <!-- Boutons call-to-action -->
+          <div class="d-flex flex-wrap gap-3">
+            <!-- Lien vers le premier composant -->
+            <a href="navbar.html" class="btn btn-success btn-lg px-4">
+              <i class="bi bi-play-fill me-2"></i>Explorer les composants
+            </a>
+            <!-- Lien vers la bannière (demo) -->
+            <a href="banner.html" class="btn btn-outline-light btn-lg px-4">
+              <i class="bi bi-eye me-2"></i>Voir la bannière
+            </a>
+          </div>
+        </div>
+        <!-- Compteur de composants : 5 colonnes sur grand écran -->
+        <div class="col-lg-5 d-none d-lg-block">
+          <!-- Grille de statistiques du kit -->
+          <div class="row g-3 justify-content-end">
+            <!-- Stat : nombre de molécules -->
+            <div class="col-6">
+              <div class="text-center p-3" style="background:rgba(255,255,255,0.1); border-radius:12px;">
+                <div style="font-size:2.5rem; font-weight:700; color:var(--ef-accent);">8</div>
+                <div style="font-size:0.85rem; opacity:0.85;">Molécules</div>
+              </div>
+            </div>
+            <!-- Stat : nombre d'organismes -->
+            <div class="col-6">
+              <div class="text-center p-3" style="background:rgba(255,255,255,0.1); border-radius:12px;">
+                <div style="font-size:2.5rem; font-weight:700; color:var(--ef-accent);">7</div>
+                <div style="font-size:0.85rem; opacity:0.85;">Organismes</div>
+              </div>
+            </div>
+            <!-- Stat : thème utilisé -->
+            <div class="col-6">
+              <div class="text-center p-3" style="background:rgba(255,255,255,0.1); border-radius:12px;">
+                <div style="font-size:2.5rem; font-weight:700; color:var(--ef-accent);">1</div>
+                <div style="font-size:0.85rem; opacity:0.85;">Thème Flatly</div>
+              </div>
+            </div>
+            <!-- Stat : nombre de pages -->
+            <div class="col-6">
+              <div class="text-center p-3" style="background:rgba(255,255,255,0.1); border-radius:12px;">
+                <div style="font-size:2.5rem; font-weight:700; color:var(--ef-accent);">11</div>
+                <div style="font-size:0.85rem; opacity:0.85;">Pages</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- SECTION PRINCIPALE — Liens vers tous les composants         -->
+  <!-- ============================================================ -->
+  <main class="container py-5">
+
+    <!-- Titre de la section de navigation du kit -->
+    <div class="text-center mb-5">
+      <span class="section-tag"><i class="bi bi-compass"></i> Navigation</span>
+      <h2 class="section-title">Tous les composants</h2>
+      <p class="section-subtitle">Cliquez sur un composant pour le voir en action</p>
+    </div>
+
+    <!-- ---------------------------------------------------------- -->
+    <!-- ORGANISMES — Composants complexes                          -->
+    <!-- ---------------------------------------------------------- -->
+    <div class="mb-5">
+      <!-- Titre de catégorie "Organismes" -->
+      <h5 class="text-uppercase fw-bold mb-3" style="font-size:0.75rem; letter-spacing:0.12em; color:var(--ef-text-muted);">
+        <i class="bi bi-boxes me-2" style="color:var(--ef-accent);"></i>Organismes
+      </h5>
+      <!-- Grille de liens : 2 colonnes sur sm, 3 sur md, 4 sur lg -->
+      <div class="row g-3">
+
+        <!-- Lien : Navbar -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="navbar.html" class="kit-link-card">
+            <!-- Icône du composant -->
+            <i class="bi bi-layout-sidebar-reverse"></i>
+            <!-- Nom et type du composant -->
+            <div>
+              <div class="fw-600">Navbar</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Footer -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="footer.html" class="kit-link-card">
+            <i class="bi bi-layout-sidebar-reverse rotate-180"></i>
+            <div>
+              <div class="fw-600">Footer</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Formulaires d'authentification -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="authentification_form.html" class="kit-link-card">
+            <i class="bi bi-person-lock"></i>
+            <div>
+              <div class="fw-600">Auth Forms</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Listes de cartes d'événements -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="cards_list.html" class="kit-link-card">
+            <i class="bi bi-grid"></i>
+            <div>
+              <div class="fw-600">Listes de cartes</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Section commentaires -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="comments.html" class="kit-link-card">
+            <i class="bi bi-chat-square-dots"></i>
+            <div>
+              <div class="fw-600">Section Commentaires</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Présentation ressource (détail événement) -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="resource_presentation.html" class="kit-link-card">
+            <i class="bi bi-calendar-event"></i>
+            <div>
+              <div class="fw-600">Présentation Ressource</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Organisme personnalisé (Billets) -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="custom_organism.html" class="kit-link-card">
+            <i class="bi bi-ticket-perforated"></i>
+            <div>
+              <div class="fw-600">Types de Billets</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Organisme (custom)</small>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------------- -->
+    <!-- MOLÉCULES — Composants simples                             -->
+    <!-- ---------------------------------------------------------- -->
+    <div class="mb-5">
+      <!-- Titre de catégorie "Molécules" -->
+      <h5 class="text-uppercase fw-bold mb-3" style="font-size:0.75rem; letter-spacing:0.12em; color:var(--ef-text-muted);">
+        <i class="bi bi-bounding-box me-2" style="color:var(--ef-accent);"></i>Molécules
+      </h5>
+      <!-- Grille de liens -->
+      <div class="row g-3">
+
+        <!-- Lien : Bannières -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="banner.html" class="kit-link-card">
+            <i class="bi bi-image"></i>
+            <div>
+              <div class="fw-600">Bannières</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Hero + Page</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Cartes (molécules) -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="cards.html" class="kit-link-card">
+            <i class="bi bi-card-image"></i>
+            <div>
+              <div class="fw-600">Cartes</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Événement · User · Ville</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Commentaire (molécule) -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="comments.html" class="kit-link-card">
+            <i class="bi bi-chat-left-text"></i>
+            <div>
+              <div class="fw-600">Commentaire</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Molécule</small>
+            </div>
+          </a>
+        </div>
+
+        <!-- Lien : Présentation d'élément -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <a href="element_presentation.html" class="kit-link-card">
+            <i class="bi bi-layout-text-window-reverse"></i>
+            <div>
+              <div class="fw-600">Feature Sections</div>
+              <small style="font-size:0.75rem; opacity:0.7;">Texte + Image</small>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------------- -->
+    <!-- INFO — Informations sur le kit                             -->
+    <!-- ---------------------------------------------------------- -->
+    <div class="row g-4 mt-2">
+      <!-- Card : Thème utilisé -->
+      <div class="col-md-4">
+        <div class="ef-resource-section text-center py-4">
+          <i class="bi bi-palette2" style="font-size:2.5rem; color:var(--ef-accent);"></i>
+          <h6 class="mt-3 mb-1 fw-700">Thème Bootswatch</h6>
+          <p class="small text-muted mb-0">Flatly — couleurs sobres et professionnelles</p>
+        </div>
+      </div>
+      <!-- Card : Technologies -->
+      <div class="col-md-4">
+        <div class="ef-resource-section text-center py-4">
+          <i class="bi bi-code-slash" style="font-size:2.5rem; color:var(--ef-accent);"></i>
+          <h6 class="mt-3 mb-1 fw-700">Technologies</h6>
+          <p class="small text-muted mb-0">Bootstrap 5 · Bootstrap Icons · CSS3 custom</p>
+        </div>
+      </div>
+      <!-- Card : Application cible -->
+      <div class="col-md-4">
+        <div class="ef-resource-section text-center py-4">
+          <i class="bi bi-calendar-heart" style="font-size:2.5rem; color:var(--ef-accent);"></i>
+          <h6 class="mt-3 mb-1 fw-700">Application cible</h6>
+          <p class="small text-muted mb-0">EventFreeka — découverte d'événements</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER — Pied de page                                       -->
+  <!-- ============================================================ -->
+  <footer class="ef-footer">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Colonne 1 : Logo + description + réseaux sociaux -->
+        <div class="col-lg-4 col-md-6">
+          <!-- Logo footer -->
+          <div class="fs-5 fw-700 text-white mb-2">Event<span class="text-success">Freeka</span></div>
+          <!-- Description courte de l'application -->
+          <p class="small mb-0">
+            La plateforme de référence pour découvrir, partager et vivre les événements
+            qui animent ta ville. Concerts, expos, sport, culture — tout est là.
+          </p>
+          <!-- Icônes réseaux sociaux -->
+          <div class="social-icons">
+            <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Colonne 2 : Liens de navigation -->
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6>Navigation</h6>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#">Événements</a></li>
+            <li><a href="#">Villes</a></li>
+            <li><a href="#">Catégories</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 : Liens compte utilisateur -->
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6>Mon compte</h6>
+          <ul>
+            <li><a href="authentification_form.html">Connexion</a></li>
+            <li><a href="authentification_form.html">Inscription</a></li>
+            <li><a href="#">Mon profil</a></li>
+            <li><a href="#">Mes billets</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 4 : Newsletter -->
+        <div class="col-lg-4 col-md-12">
+          <h6>Newsletter</h6>
+          <p class="small">Recevez chaque semaine les meilleurs événements près de chez vous.</p>
+          <!-- Formulaire d'inscription à la newsletter -->
+          <div class="input-group">
+            <input type="email" class="form-control form-control-sm bg-white" placeholder="votre@email.com" aria-label="Email newsletter">
+            <!-- Bouton de soumission -->
+            <button class="btn btn-success btn-sm px-3">S'inscrire</button>
+          </div>
+        </div>
+
+      </div>
+      <!-- Barre de copyright -->
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 EventFreeka · Fait avec <i class="bi bi-heart-fill text-danger"></i> et Bootstrap 5</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5 (Bundle incluant Popper.js pour les dropdowns/modals) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

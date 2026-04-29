@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 -->
+  <meta charset="UTF-8">
+  <!-- Viewport responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre de l'onglet -->
+  <title>EventFreeka — Listes de cartes (Organismes)</title>
+  <!-- Thème Bootswatch Flatly -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Styles personnalisés EventFreeka -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar de navigation du kit -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary ef-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Event<span>Freeka</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navKit" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navKit">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid me-1"></i>Kit UI</a></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm px-3" href="authentification_form.html">Connexion</a></li>
+          <li class="nav-item"><a class="btn btn-success btn-sm px-3" href="authentification_form.html">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Petite bannière de page -->
+  <section class="ef-banner-page">
+    <div class="page-bg" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400');"></div>
+    <div class="container page-content">
+      <h2><i class="bi bi-grid me-2" style="color:var(--ef-accent);"></i>Listes de cartes</h2>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Kit UI</a></li>
+          <li class="breadcrumb-item active">Organismes — Listes de cartes</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- SECTION PRINCIPALE                                          -->
+  <!-- ============================================================ -->
+  <main class="container py-5">
+
+    <!-- Lien retour au kit -->
+    <a href="index.html" class="back-to-kit"><i class="bi bi-arrow-left"></i>Retour au kit UI</a>
+
+    <!-- En-tête de la page -->
+    <span class="section-tag"><i class="bi bi-boxes"></i>Organismes</span>
+    <h1 class="section-title">Listes de cartes</h1>
+    <p class="section-subtitle">Deux organismes : grille d'événements pour la page d'accueil, liste de participants pour la page d'un événement.</p>
+
+    <!-- ========================================================== -->
+    <!-- ORGANISME 1 : GRILLE D'ÉVÉNEMENTS                          -->
+    <!-- Description : Grille responsive de cartes d'événements     -->
+    <!--               avec filtres de catégorie                    -->
+    <!-- ========================================================== -->
+    <div class="component-demo">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+        <!-- Titre de l'organisme -->
+        <div>
+          <h4 class="fw-700 mb-1">1. Grille d'événements</h4>
+          <p class="text-muted small mb-0">Organisme principal de la page d'accueil — affiche les événements en grille 3 colonnes.</p>
+        </div>
+        <!-- Lien vers tous les événements -->
+        <a href="#" class="btn btn-outline-success btn-sm px-3 fw-600">
+          Voir tout <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+
+      <!-- Barre de filtres par catégorie -->
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <!-- Filtre : Tous -->
+        <button class="btn btn-success btn-sm px-3 fw-600">Tous</button>
+        <!-- Filtre : Concerts -->
+        <button class="btn btn-outline-secondary btn-sm px-3">
+          <i class="bi bi-music-note me-1"></i>Concerts
+        </button>
+        <!-- Filtre : Sport -->
+        <button class="btn btn-outline-secondary btn-sm px-3">
+          <i class="bi bi-trophy me-1"></i>Sport
+        </button>
+        <!-- Filtre : Culture -->
+        <button class="btn btn-outline-secondary btn-sm px-3">
+          <i class="bi bi-easel me-1"></i>Culture
+        </button>
+        <!-- Filtre : Gastronomie -->
+        <button class="btn btn-outline-secondary btn-sm px-3">
+          <i class="bi bi-cup-hot me-1"></i>Gastronomie
+        </button>
+        <!-- Filtre : Gratuit -->
+        <button class="btn btn-outline-success btn-sm px-3">
+          <i class="bi bi-tag me-1"></i>Gratuit
+        </button>
+      </div>
+
+      <!-- Grille de 6 cartes d'événements — 3 colonnes sur desktop -->
+      <div class="row g-4">
+
+        <!-- Carte événement 1 : Concert -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600" alt="Rock Festival" class="card-img-top">
+              <span class="badge bg-danger category-badge">Concert</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Rock Festival Paris 2026</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>Sam. 15 Mars 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Stade de France, Paris</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>1 240 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price">45 €</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">Réserver</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte événement 2 : Exposition -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600" alt="Expo Art" class="card-img-top">
+              <span class="badge bg-primary category-badge">Exposition</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Lumières de l'Art — Expo Moderne</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>1 Fév. — 30 Avr. 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Centre Pompidou, Paris</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>820 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price free">Gratuit</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">S'inscrire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte événement 3 : Sport -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600" alt="Marathon" class="card-img-top">
+              <span class="badge bg-warning text-dark category-badge">Sport</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Marathon International de Lyon</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>Dim. 22 Juin 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Place Bellecour, Lyon</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>3 560 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price">25 €</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">Réserver</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte événement 4 : Festival -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600" alt="Jazz Festival" class="card-img-top">
+              <span class="badge bg-info text-white category-badge">Jazz</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Jazz sur Seine — Festival d'été</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>Ven. 10 Juil. 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Berges de la Seine, Paris</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>2 100 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price">35 €</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">Réserver</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte événement 5 : Gastronomie -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=600" alt="Salon Gastronomie" class="card-img-top">
+              <span class="badge bg-success category-badge">Gastro</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Salon de la Gastronomie Bordelaise</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>Sam. 5 Sept. 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Palais des Congrès, Bordeaux</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>650 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price free">Gratuit</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">S'inscrire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte événement 6 : Théâtre -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="ef-card-event">
+            <div class="card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=600" alt="Théâtre" class="card-img-top">
+              <span class="badge bg-dark category-badge">Théâtre</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Hamlet — Mise en scène contemporaine</h5>
+              <div class="card-meta"><i class="bi bi-calendar3 text-success"></i><span>Mar. 18 Avr. 2026</span></div>
+              <div class="card-meta"><i class="bi bi-geo-alt text-success"></i><span>Théâtre du Châtelet, Paris</span></div>
+              <div class="card-meta"><i class="bi bi-people text-success"></i><span>480 participants</span></div>
+            </div>
+            <div class="card-footer">
+              <span class="price">28 €</span>
+              <a href="#" class="btn btn-success btn-sm px-3 fw-600">Réserver</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- fin row grille événements -->
+
+      <!-- Bouton "Charger plus" avec pagination -->
+      <div class="text-center mt-4">
+        <button class="btn btn-outline-success px-5 fw-600">
+          <i class="bi bi-plus-circle me-2"></i>Charger plus d'événements
+        </button>
+      </div>
+
+    </div><!-- fin organisme 1 -->
+
+    <!-- Séparateur -->
+    <hr class="my-5">
+
+    <!-- ========================================================== -->
+    <!-- ORGANISME 2 : LISTE DE PARTICIPANTS (cartes horizontales)  -->
+    <!-- Description : Liste des participants à un événement        -->
+    <!-- ========================================================== -->
+    <div class="component-demo">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+        <div>
+          <h4 class="fw-700 mb-1">2. Liste de participants</h4>
+          <p class="text-muted small mb-0">Organisme pour la page d'un événement — affiche les participants en cartes horizontales.</p>
+        </div>
+        <!-- Compteur de participants -->
+        <span class="badge bg-success px-3 py-2" style="font-size:0.85rem;">
+          <i class="bi bi-people me-1"></i>1 240 participants
+        </span>
+      </div>
+
+      <!-- Barre de recherche des participants -->
+      <div class="input-group mb-4" style="max-width:400px;">
+        <span class="input-group-text"><i class="bi bi-search"></i></span>
+        <input type="text" class="form-control" placeholder="Rechercher un participant...">
+      </div>
+
+      <!-- Liste de 6 cartes horizontales de participants -->
+      <div class="row g-3">
+
+        <!-- Participant 1 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=5" alt="Sophie Martin" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Sophie Martin</div>
+                <div class="user-role"><span class="badge bg-success-subtle text-success" style="font-size:0.7rem;">Organisatrice</span></div>
+                <div class="user-bio mt-1">Passionnée de musique et de culture parisienne.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0">
+                <i class="bi bi-person"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Participant 2 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=12" alt="Lucas Bernard" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Lucas Bernard</div>
+                <div class="user-role"><span class="badge bg-info-subtle text-info" style="font-size:0.7rem;">Participant</span></div>
+                <div class="user-bio mt-1">Fan de jazz et de concerts live.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0"><i class="bi bi-person"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Participant 3 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Amina Diallo" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Amina Diallo</div>
+                <div class="user-role"><span class="badge bg-warning-subtle text-warning" style="font-size:0.7rem;">Bénévole</span></div>
+                <div class="user-bio mt-1">Étudiante en événementiel, bénévole active.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0"><i class="bi bi-person"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Participant 4 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=32" alt="Pierre Lefebvre" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Pierre Lefebvre</div>
+                <div class="user-role"><span class="badge bg-info-subtle text-info" style="font-size:0.7rem;">Participant</span></div>
+                <div class="user-bio mt-1">Photographe amateur, immortalise chaque moment.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0"><i class="bi bi-person"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Participant 5 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=25" alt="Marie Rousseau" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Marie Rousseau</div>
+                <div class="user-role"><span class="badge bg-info-subtle text-info" style="font-size:0.7rem;">Participant</span></div>
+                <div class="user-bio mt-1">Artiste plasticienne et amatrice de musique.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0"><i class="bi bi-person"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Participant 6 -->
+        <div class="col-md-6">
+          <div class="ef-card-user p-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://i.pravatar.cc/100?img=60" alt="Karim Benali" class="user-avatar">
+              <div class="flex-1">
+                <div class="user-name">Karim Benali</div>
+                <div class="user-role"><span class="badge bg-danger-subtle text-danger" style="font-size:0.7rem;">Intervenant</span></div>
+                <div class="user-bio mt-1">Musicien professionnel et enseignant.</div>
+              </div>
+              <a href="#" class="btn btn-outline-success btn-sm px-3 flex-shrink-0"><i class="bi bi-person"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- fin row participants -->
+
+      <!-- Bouton charger plus de participants -->
+      <div class="text-center mt-4">
+        <button class="btn btn-outline-success px-5 fw-600">
+          <i class="bi bi-plus-circle me-2"></i>Voir plus de participants
+        </button>
+      </div>
+
+    </div><!-- fin organisme 2 -->
+
+  </main>
+
+  <!-- Footer simplifié -->
+  <footer class="ef-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4"><div class="fs-5 fw-bold text-white mb-2">Event<span class="text-success">Freeka</span></div><p class="small">La plateforme de référence pour les événements.</p><div class="social-icons"><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></div></div>
+        <div class="col-lg-2 col-6"><h6>Navigation</h6><ul><li><a href="index.html">Accueil</a></li><li><a href="#">Événements</a></li><li><a href="#">Villes</a></li></ul></div>
+        <div class="col-lg-2 col-6"><h6>Mon compte</h6><ul><li><a href="authentification_form.html">Connexion</a></li><li><a href="authentification_form.html">Inscription</a></li></ul></div>
+        <div class="col-lg-4"><h6>Newsletter</h6><p class="small">Les meilleurs événements chaque semaine.</p><div class="input-group"><input type="email" class="form-control form-control-sm" placeholder="votre@email.com"><button class="btn btn-success btn-sm">OK</button></div></div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2026 EventFreeka · Bootstrap 5 + Bootswatch Flatly</p></div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5 avec Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

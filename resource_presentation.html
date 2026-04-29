@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 -->
+  <meta charset="UTF-8">
+  <!-- Viewport responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre de l'onglet -->
+  <title>EventFreeka — Présentation Ressource (Organisme)</title>
+  <!-- Thème Bootswatch Flatly -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Styles personnalisés EventFreeka -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar de navigation du kit -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary ef-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Event<span>Freeka</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navKit" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navKit">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid me-1"></i>Kit UI</a></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm px-3" href="authentification_form.html">Connexion</a></li>
+          <li class="nav-item"><a class="btn btn-success btn-sm px-3" href="authentification_form.html">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Petite bannière de page -->
+  <section class="ef-banner-page">
+    <div class="page-bg" style="background-image:url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1400');"></div>
+    <div class="container page-content">
+      <h2><i class="bi bi-calendar-event me-2" style="color:var(--ef-accent);"></i>Rock Festival Paris 2026</h2>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Kit UI</a></li>
+          <li class="breadcrumb-item"><a href="#">Événements</a></li>
+          <li class="breadcrumb-item active">Rock Festival Paris 2026</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- ORGANISME : PRÉSENTATION RESSOURCE (page de détail)         -->
+  <!-- Description : Page show d'un événement sur EventFreeka      -->
+  <!-- Structure : image (8 col) + sidebar infos (4 col)           -->
+  <!--             description (8 col) + infos secondaires (4 col) -->
+  <!-- ============================================================ -->
+  <main class="container py-5">
+
+    <!-- Lien retour au kit -->
+    <a href="index.html" class="back-to-kit"><i class="bi bi-arrow-left"></i>Retour au kit UI</a>
+
+    <!-- Étiquette de type du composant -->
+    <span class="section-tag"><i class="bi bi-boxes"></i>Organisme</span>
+    <h1 class="section-title">Présentation Ressource</h1>
+    <p class="section-subtitle mb-4">
+      Page de détail d'un événement. Image principale (8 col) + sidebar d'informations (4 col),
+      puis description (8 col) + infos secondaires (4 col).
+    </p>
+
+    <!-- ========================================================== -->
+    <!-- LIGNE 1 : Image principale + Sidebar d'informations         -->
+    <!-- ========================================================== -->
+    <div class="row g-4 mb-4">
+
+      <!-- Colonne gauche : Image principale de l'événement (8/12) -->
+      <div class="col-lg-8">
+        <div class="ef-resource-section p-0 overflow-hidden">
+          <!-- Image de couverture de l'événement -->
+          <img
+            src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200"
+            alt="Rock Festival Paris 2026"
+            class="ef-resource-main-img"
+            style="border-radius: var(--ef-radius-lg);">
+
+          <!-- Infos rapides sous l'image (icônes + texte) -->
+          <div class="p-3 d-flex flex-wrap gap-3 border-top" style="background:white; border-radius:0 0 var(--ef-radius-lg) var(--ef-radius-lg);">
+            <!-- Catégorie de l'événement -->
+            <span class="badge bg-danger px-3 py-2" style="font-size:0.8rem;">
+              <i class="bi bi-music-note me-1"></i>Concert · Rock
+            </span>
+            <!-- Nombre de participants -->
+            <span class="d-flex align-items-center gap-1 text-muted small">
+              <i class="bi bi-people text-success"></i>1 240 participants
+            </span>
+            <!-- Note de l'événement -->
+            <span class="d-flex align-items-center gap-1 text-muted small">
+              <i class="bi bi-star-fill text-warning"></i>4,8 / 5 (312 avis)
+            </span>
+            <!-- Partage sur réseaux sociaux -->
+            <div class="ms-auto d-flex gap-2">
+              <button class="btn btn-outline-secondary btn-sm px-2" title="Partager sur Twitter">
+                <i class="bi bi-twitter-x"></i>
+              </button>
+              <button class="btn btn-outline-secondary btn-sm px-2" title="Partager sur Facebook">
+                <i class="bi bi-facebook"></i>
+              </button>
+              <button class="btn btn-outline-secondary btn-sm px-2" title="Copier le lien">
+                <i class="bi bi-link-45deg"></i>
+              </button>
+              <!-- Bouton favoris -->
+              <button class="btn btn-outline-danger btn-sm px-2" title="Ajouter aux favoris">
+                <i class="bi bi-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne droite : Sidebar des informations importantes (4/12) -->
+      <div class="col-lg-4">
+        <!-- Carte sticky d'informations -->
+        <div class="ef-resource-info-card">
+
+          <!-- Titre de l'événement dans la sidebar -->
+          <h3 class="fw-700 mb-1" style="font-size:1.3rem;">Rock Festival Paris 2026</h3>
+          <!-- Organisateur -->
+          <p class="small text-muted mb-3">Par <a href="#" class="text-success fw-600">Sophie Martin Events</a></p>
+
+          <!-- Prix et bouton d'achat -->
+          <div class="text-center mb-4 p-3" style="background:rgba(24,188,156,0.08); border-radius:var(--ef-radius);">
+            <div style="font-size:0.8rem; color:var(--ef-text-muted); margin-bottom:0.25rem;">À partir de</div>
+            <!-- Prix du billet -->
+            <div style="font-size:2.2rem; font-weight:700; color:var(--ef-accent);">45 €</div>
+            <!-- Nombre de billets restants -->
+            <div style="font-size:0.78rem; color:#e74c3c;" class="mb-3">
+              <i class="bi bi-fire me-1"></i>Seulement 48 billets restants !
+            </div>
+            <!-- Bouton principal de réservation -->
+            <a href="authentification_form.html" class="btn btn-success w-100 fw-600 mb-2">
+              <i class="bi bi-ticket me-2"></i>Réserver ma place
+            </a>
+            <!-- Bouton secondaire : liste d'attente -->
+            <a href="#" class="btn btn-outline-secondary w-100 btn-sm fw-600">
+              <i class="bi bi-bell me-1"></i>M'alerter si place disponible
+            </a>
+          </div>
+
+          <!-- -------------------------------------------------- -->
+          <!-- Lignes d'informations clés de l'événement          -->
+          <!-- -------------------------------------------------- -->
+
+          <!-- Ligne info : Date et heure -->
+          <div class="ef-resource-info-row">
+            <i class="bi bi-calendar3 info-icon"></i>
+            <div>
+              <span class="info-label">Date & Heure</span>
+              <span class="info-value">Samedi 15 Mars 2026 — 20h00</span>
+            </div>
+          </div>
+
+          <!-- Ligne info : Lieu -->
+          <div class="ef-resource-info-row">
+            <i class="bi bi-geo-alt info-icon"></i>
+            <div>
+              <span class="info-label">Lieu</span>
+              <span class="info-value">Stade de France — Saint-Denis (93)</span>
+            </div>
+          </div>
+
+          <!-- Ligne info : Durée -->
+          <div class="ef-resource-info-row">
+            <i class="bi bi-clock info-icon"></i>
+            <div>
+              <span class="info-label">Durée</span>
+              <span class="info-value">4 heures (20h00 — 00h00)</span>
+            </div>
+          </div>
+
+          <!-- Ligne info : Organisateur -->
+          <div class="ef-resource-info-row">
+            <i class="bi bi-person-badge info-icon"></i>
+            <div>
+              <span class="info-label">Organisateur</span>
+              <span class="info-value">Sophie Martin Events</span>
+            </div>
+          </div>
+
+          <!-- Ligne info : Capacité -->
+          <div class="ef-resource-info-row">
+            <i class="bi bi-people info-icon"></i>
+            <div>
+              <span class="info-label">Capacité</span>
+              <span class="info-value">80 000 places · 1 240 inscrits</span>
+            </div>
+          </div>
+
+        </div><!-- fin ef-resource-info-card -->
+      </div><!-- fin colonne sidebar -->
+
+    </div><!-- fin ligne 1 -->
+
+    <!-- ========================================================== -->
+    <!-- LIGNE 2 : Description + Informations secondaires            -->
+    <!-- ========================================================== -->
+    <div class="row g-4">
+
+      <!-- Colonne gauche : Description détaillée (8/12) -->
+      <div class="col-lg-8">
+
+        <!-- Section description -->
+        <div class="ef-resource-section">
+          <!-- Titre de la section description -->
+          <h4 class="fw-700 mb-3">
+            <i class="bi bi-file-text me-2 text-success"></i>Description de l'événement
+          </h4>
+          <!-- Corps de la description -->
+          <p>
+            Le <strong>Rock Festival Paris 2026</strong> revient pour une édition encore plus spectaculaire !
+            Après le succès retentissant de l'année dernière avec plus de 70 000 spectateurs, nous vous
+            donnons rendez-vous au mythique Stade de France pour une nuit inoubliable.
+          </p>
+          <p>
+            Cette année, la programmation réunit les plus grands noms du rock international et de la scène
+            française émergente. Attendez-vous à une mise en scène grandiose, des effets pyrotechniques
+            époustouflants et une acoustique parfaite grâce à notre partenaire technique.
+          </p>
+          <!-- Liste des artistes programmés -->
+          <h6 class="fw-700 mt-4 mb-3">Programmation</h6>
+          <div class="row g-2">
+            <!-- Artiste 1 -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-2 p-2 bg-light rounded">
+                <i class="bi bi-music-note-beamed text-success fs-5"></i>
+                <div>
+                  <div class="fw-600" style="font-size:0.9rem;">The Rolling Stones Revival</div>
+                  <div class="text-muted" style="font-size:0.78rem;">20h00 — Scène principale</div>
+                </div>
+              </div>
+            </div>
+            <!-- Artiste 2 -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-2 p-2 bg-light rounded">
+                <i class="bi bi-music-note-beamed text-success fs-5"></i>
+                <div>
+                  <div class="fw-600" style="font-size:0.9rem;">Les Wampas</div>
+                  <div class="text-muted" style="font-size:0.78rem;">21h30 — Scène principale</div>
+                </div>
+              </div>
+            </div>
+            <!-- Artiste 3 -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-2 p-2 bg-light rounded">
+                <i class="bi bi-music-note-beamed text-success fs-5"></i>
+                <div>
+                  <div class="fw-600" style="font-size:0.9rem;">Indochine</div>
+                  <div class="text-muted" style="font-size:0.78rem;">23h00 — Clôture</div>
+                </div>
+              </div>
+            </div>
+            <!-- Artiste 4 -->
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-2 p-2 bg-light rounded">
+                <i class="bi bi-music-note-beamed text-success fs-5"></i>
+                <div>
+                  <div class="fw-600" style="font-size:0.9rem;">Rock Émergence (4 groupes)</div>
+                  <div class="text-muted" style="font-size:0.78rem;">19h00 — Scène secondaire</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Informations pratiques -->
+          <h6 class="fw-700 mt-4 mb-3">Informations pratiques</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Accès PMR disponible — contacter l'organisateur</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Consigne à bagages sur place (5 € / bagage)</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Restauration et bars ouverts dès 18h30</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Parking P1 et P2 disponibles (15 € / voiture)</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>RER B — Station Stade de France / Saint-Denis</li>
+          </ul>
+        </div><!-- fin section description -->
+
+      </div><!-- fin colonne description -->
+
+      <!-- Colonne droite : Informations secondaires (4/12) -->
+      <div class="col-lg-4">
+
+        <!-- Widget carte de localisation (placeholder) -->
+        <div class="ef-resource-section mb-3">
+          <h6 class="fw-700 mb-2"><i class="bi bi-map me-2 text-success"></i>Localisation</h6>
+          <!-- Placeholder de carte Google Maps -->
+          <div class="rounded overflow-hidden mb-2" style="height:160px; background: linear-gradient(135deg, #e8f4f8, #d4edda); display:flex; align-items:center; justify-content:center;">
+            <div class="text-center text-muted">
+              <i class="bi bi-map" style="font-size:2.5rem; color:var(--ef-accent);"></i>
+              <div class="small mt-1">Stade de France, Saint-Denis</div>
+            </div>
+          </div>
+          <!-- Adresse complète -->
+          <p class="small text-muted mb-0">
+            <i class="bi bi-geo-alt me-1 text-success"></i>
+            Rue Francis de Pressensé, 93210 Saint-Denis
+          </p>
+        </div>
+
+        <!-- Widget de partage social -->
+        <div class="ef-resource-section mb-3">
+          <h6 class="fw-700 mb-3"><i class="bi bi-share me-2 text-success"></i>Partager l'événement</h6>
+          <div class="d-grid gap-2">
+            <!-- Bouton partage Twitter -->
+            <a href="#" class="btn btn-outline-secondary btn-sm text-start px-3">
+              <i class="bi bi-twitter-x me-2"></i>Partager sur X (Twitter)
+            </a>
+            <!-- Bouton partage Facebook -->
+            <a href="#" class="btn btn-outline-secondary btn-sm text-start px-3">
+              <i class="bi bi-facebook me-2 text-primary"></i>Partager sur Facebook
+            </a>
+            <!-- Bouton copier le lien -->
+            <a href="#" class="btn btn-outline-secondary btn-sm text-start px-3">
+              <i class="bi bi-link-45deg me-2"></i>Copier le lien
+            </a>
+          </div>
+        </div>
+
+        <!-- Widget "Signaler / Contacter" -->
+        <div class="ef-resource-section">
+          <h6 class="fw-700 mb-2"><i class="bi bi-person-badge me-2 text-success"></i>Organisateur</h6>
+          <!-- Profil de l'organisateur -->
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="https://i.pravatar.cc/48?img=5" alt="Sophie Martin" class="rounded-circle" width="44" height="44">
+            <div>
+              <div class="fw-600" style="font-size:0.9rem;">Sophie Martin</div>
+              <div class="text-muted" style="font-size:0.78rem;">42 événements organisés</div>
+            </div>
+          </div>
+          <!-- Bouton contacter l'organisateur -->
+          <a href="#" class="btn btn-outline-success w-100 btn-sm fw-600">
+            <i class="bi bi-envelope me-1"></i>Contacter l'organisateur
+          </a>
+        </div>
+
+      </div><!-- fin colonne infos secondaires -->
+
+    </div><!-- fin ligne 2 -->
+
+  </main>
+
+  <!-- Footer simplifié -->
+  <footer class="ef-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4"><div class="fs-5 fw-bold text-white mb-2">Event<span class="text-success">Freeka</span></div><p class="small">La plateforme de référence pour les événements.</p><div class="social-icons"><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></div></div>
+        <div class="col-lg-2 col-6"><h6>Navigation</h6><ul><li><a href="index.html">Accueil</a></li><li><a href="#">Événements</a></li><li><a href="#">Villes</a></li></ul></div>
+        <div class="col-lg-2 col-6"><h6>Mon compte</h6><ul><li><a href="authentification_form.html">Connexion</a></li><li><a href="authentification_form.html">Inscription</a></li></ul></div>
+        <div class="col-lg-4"><h6>Newsletter</h6><p class="small">Les meilleurs événements chaque semaine.</p><div class="input-group"><input type="email" class="form-control form-control-sm" placeholder="votre@email.com"><button class="btn btn-success btn-sm">OK</button></div></div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2026 EventFreeka · Bootstrap 5 + Bootswatch Flatly</p></div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5 avec Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

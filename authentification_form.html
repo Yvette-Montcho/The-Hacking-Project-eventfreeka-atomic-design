@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 pour les caractères spéciaux -->
+  <meta charset="UTF-8">
+  <!-- Viewport responsive pour mobile/tablette/desktop -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre affiché dans l'onglet du navigateur -->
+  <title>EventFreeka — Formulaires d'authentification (Organisme)</title>
+  <!-- Thème Bootswatch Flatly (Bootstrap 5) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bibliothèque d'icônes Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Feuille de style personnalisée EventFreeka -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================ -->
+  <!-- ORGANISME : FORMULAIRES D'AUTHENTIFICATION                  -->
+  <!-- 4 formulaires : Connexion · Inscription · Mot de passe      -->
+  <!--                 oublié · Réinitialisation du mot de passe   -->
+  <!-- ============================================================ -->
+
+  <!-- Wrapper centré avec dégradé de fond -->
+  <div class="auth-wrapper">
+    <div class="container">
+      <div class="row justify-content-center g-4">
+
+        <!-- ====================================================== -->
+        <!-- COLONNE GAUCHE : Branding + navigation entre formulaires-->
+        <!-- ====================================================== -->
+        <div class="col-lg-3 d-none d-lg-flex flex-column justify-content-center text-white">
+          <!-- Logo grande taille pour la page d'authentification -->
+          <div class="mb-4">
+            <div style="font-size:2rem; font-weight:700;">
+              Event<span style="color:var(--ef-accent);">Freeka</span>
+            </div>
+            <!-- Slogan de l'application -->
+            <p class="mt-2" style="opacity:0.8;">Découvrez les événements qui vous ressemblent.</p>
+          </div>
+          <!-- Navigation entre les 4 formulaires (onglets simulés) -->
+          <div class="d-flex flex-column gap-2">
+            <!-- Lien vers le formulaire de connexion -->
+            <a href="#form-login" class="btn btn-outline-light btn-sm text-start px-3">
+              <i class="bi bi-box-arrow-in-right me-2"></i>Connexion
+            </a>
+            <!-- Lien vers le formulaire d'inscription -->
+            <a href="#form-register" class="btn btn-outline-light btn-sm text-start px-3">
+              <i class="bi bi-person-plus me-2"></i>Inscription
+            </a>
+            <!-- Lien vers le formulaire mot de passe oublié -->
+            <a href="#form-forgot" class="btn btn-outline-light btn-sm text-start px-3">
+              <i class="bi bi-key me-2"></i>Mot de passe oublié
+            </a>
+            <!-- Lien vers le formulaire de réinitialisation -->
+            <a href="#form-reset" class="btn btn-outline-light btn-sm text-start px-3">
+              <i class="bi bi-shield-lock me-2"></i>Réinitialisation
+            </a>
+            <!-- Lien retour au kit UI -->
+            <a href="index.html" class="btn btn-success btn-sm text-start px-3 mt-3">
+              <i class="bi bi-arrow-left me-2"></i>Retour au kit
+            </a>
+          </div>
+        </div>
+
+        <!-- ====================================================== -->
+        <!-- COLONNE DROITE : Les 4 formulaires empilés             -->
+        <!-- ====================================================== -->
+        <div class="col-lg-8">
+          <div class="row g-4">
+
+            <!-- ================================================== -->
+            <!-- FORMULAIRE 1 : CONNEXION                           -->
+            <!-- ================================================== -->
+            <div class="col-md-6" id="form-login">
+              <!-- Carte blanche du formulaire de connexion -->
+              <div class="auth-card">
+                <!-- Logo dans le formulaire -->
+                <div class="auth-logo">Event<span>Freeka</span></div>
+                <!-- Titre du formulaire -->
+                <h2>Connexion</h2>
+                <!-- Sous-titre d'invitation -->
+                <p class="auth-subtitle">Bon retour parmi nous !</p>
+
+                <!-- Formulaire de connexion -->
+                <form novalidate>
+                  <!-- Champ adresse email -->
+                  <div class="mb-3">
+                    <label for="login-email" class="form-label small fw-600">Adresse email</label>
+                    <div class="input-group">
+                      <!-- Icône dans le champ -->
+                      <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                      <!-- Input email -->
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="login-email"
+                        placeholder="votre@email.com"
+                        required>
+                    </div>
+                  </div>
+
+                  <!-- Champ mot de passe -->
+                  <div class="mb-3">
+                    <!-- Label avec lien "Mot de passe oublié ?" -->
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="login-password" class="form-label small fw-600">Mot de passe</label>
+                      <a href="#form-forgot" class="small text-success">Oublié ?</a>
+                    </div>
+                    <div class="input-group">
+                      <!-- Icône cadenas dans le champ -->
+                      <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                      <!-- Input mot de passe -->
+                      <input
+                        type="password"
+                        class="form-control"
+                        id="login-password"
+                        placeholder="Votre mot de passe"
+                        required>
+                    </div>
+                  </div>
+
+                  <!-- Case à cocher "Se souvenir de moi" -->
+                  <div class="mb-4">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="remember-me">
+                      <label class="form-check-label small" for="remember-me">Se souvenir de moi</label>
+                    </div>
+                  </div>
+
+                  <!-- Bouton de soumission -->
+                  <button type="submit" class="btn btn-success w-100 fw-600">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Se connecter
+                  </button>
+
+                  <!-- Séparateur "ou" -->
+                  <div class="divider-text my-3">ou</div>
+
+                  <!-- Bouton connexion via Google (OAuth) -->
+                  <button type="button" class="btn btn-outline-secondary w-100 fw-600">
+                    <i class="bi bi-google me-2 text-danger"></i>Continuer avec Google
+                  </button>
+                </form>
+
+                <!-- Lien vers l'inscription -->
+                <p class="text-center mt-3 small mb-0">
+                  Pas encore de compte ?
+                  <a href="#form-register" class="text-success fw-600">S'inscrire</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- ================================================== -->
+            <!-- FORMULAIRE 2 : INSCRIPTION                         -->
+            <!-- ================================================== -->
+            <div class="col-md-6" id="form-register">
+              <!-- Carte blanche du formulaire d'inscription -->
+              <div class="auth-card">
+                <!-- Logo -->
+                <div class="auth-logo">Event<span>Freeka</span></div>
+                <!-- Titre -->
+                <h2>Inscription</h2>
+                <!-- Sous-titre -->
+                <p class="auth-subtitle">Créez votre compte gratuitement</p>
+
+                <!-- Formulaire d'inscription -->
+                <form novalidate>
+                  <!-- Champs prénom et nom sur la même ligne -->
+                  <div class="row g-2 mb-3">
+                    <!-- Prénom -->
+                    <div class="col-6">
+                      <label for="reg-firstname" class="form-label small fw-600">Prénom</label>
+                      <input type="text" class="form-control" id="reg-firstname" placeholder="Sophie" required>
+                    </div>
+                    <!-- Nom -->
+                    <div class="col-6">
+                      <label for="reg-lastname" class="form-label small fw-600">Nom</label>
+                      <input type="text" class="form-control" id="reg-lastname" placeholder="Martin" required>
+                    </div>
+                  </div>
+
+                  <!-- Champ email -->
+                  <div class="mb-3">
+                    <label for="reg-email" class="form-label small fw-600">Adresse email</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                      <input type="email" class="form-control" id="reg-email" placeholder="votre@email.com" required>
+                    </div>
+                  </div>
+
+                  <!-- Champ mot de passe -->
+                  <div class="mb-3">
+                    <label for="reg-password" class="form-label small fw-600">Mot de passe</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                      <input type="password" class="form-control" id="reg-password" placeholder="8+ caractères" required>
+                    </div>
+                    <!-- Indicateur de force du mot de passe -->
+                    <div class="progress mt-1" style="height:3px;">
+                      <div class="progress-bar bg-success" style="width:60%"></div>
+                    </div>
+                  </div>
+
+                  <!-- Case à cocher acceptation des CGU -->
+                  <div class="mb-3">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="accept-terms" required>
+                      <label class="form-check-label small" for="accept-terms">
+                        J'accepte les <a href="#" class="text-success">CGU</a> et la
+                        <a href="#" class="text-success">politique de confidentialité</a>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Bouton de soumission -->
+                  <button type="submit" class="btn btn-success w-100 fw-600">
+                    <i class="bi bi-person-plus me-2"></i>Créer mon compte
+                  </button>
+
+                  <!-- Séparateur -->
+                  <div class="divider-text my-3">ou</div>
+
+                  <!-- Bouton inscription via Google -->
+                  <button type="button" class="btn btn-outline-secondary w-100 fw-600">
+                    <i class="bi bi-google me-2 text-danger"></i>S'inscrire avec Google
+                  </button>
+                </form>
+
+                <!-- Lien vers la connexion -->
+                <p class="text-center mt-3 small mb-0">
+                  Déjà un compte ?
+                  <a href="#form-login" class="text-success fw-600">Se connecter</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- ================================================== -->
+            <!-- FORMULAIRE 3 : MOT DE PASSE OUBLIÉ                 -->
+            <!-- ================================================== -->
+            <div class="col-md-6" id="form-forgot">
+              <!-- Carte du formulaire mot de passe oublié -->
+              <div class="auth-card">
+                <!-- Icône illustrative -->
+                <div class="text-center mb-3">
+                  <div style="width:60px; height:60px; background:rgba(24,188,156,0.1); border-radius:50%; display:inline-flex; align-items:center; justify-content:center;">
+                    <i class="bi bi-key" style="font-size:1.75rem; color:var(--ef-accent);"></i>
+                  </div>
+                </div>
+                <!-- Titre du formulaire -->
+                <h2>Mot de passe oublié ?</h2>
+                <!-- Instructions pour l'utilisateur -->
+                <p class="auth-subtitle">
+                  Entrez votre email et nous vous enverrons un lien de réinitialisation.
+                </p>
+
+                <!-- Formulaire de récupération de mot de passe -->
+                <form novalidate>
+                  <!-- Champ email pour récupération -->
+                  <div class="mb-4">
+                    <label for="forgot-email" class="form-label small fw-600">Adresse email</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                      <input type="email" class="form-control" id="forgot-email" placeholder="votre@email.com" required>
+                    </div>
+                  </div>
+
+                  <!-- Bouton d'envoi du lien de réinitialisation -->
+                  <button type="submit" class="btn btn-success w-100 fw-600">
+                    <i class="bi bi-send me-2"></i>Envoyer le lien
+                  </button>
+                </form>
+
+                <!-- Lien retour vers la connexion -->
+                <p class="text-center mt-3 small mb-0">
+                  <a href="#form-login" class="text-success fw-600">
+                    <i class="bi bi-arrow-left me-1"></i>Retour à la connexion
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <!-- ================================================== -->
+            <!-- FORMULAIRE 4 : RÉINITIALISATION DU MOT DE PASSE    -->
+            <!-- ================================================== -->
+            <div class="col-md-6" id="form-reset">
+              <!-- Carte du formulaire de réinitialisation -->
+              <div class="auth-card">
+                <!-- Icône illustrative -->
+                <div class="text-center mb-3">
+                  <div style="width:60px; height:60px; background:rgba(24,188,156,0.1); border-radius:50%; display:inline-flex; align-items:center; justify-content:center;">
+                    <i class="bi bi-shield-lock" style="font-size:1.75rem; color:var(--ef-accent);"></i>
+                  </div>
+                </div>
+                <!-- Titre -->
+                <h2>Nouveau mot de passe</h2>
+                <!-- Sous-titre -->
+                <p class="auth-subtitle">Choisissez un mot de passe sécurisé.</p>
+
+                <!-- Formulaire de réinitialisation du mot de passe -->
+                <form novalidate>
+                  <!-- Champ nouveau mot de passe -->
+                  <div class="mb-3">
+                    <label for="reset-password" class="form-label small fw-600">Nouveau mot de passe</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                      <input type="password" class="form-control" id="reset-password" placeholder="8+ caractères" required>
+                    </div>
+                    <!-- Indicateur de force du mot de passe -->
+                    <div class="progress mt-1" style="height:3px;">
+                      <div class="progress-bar bg-warning" style="width:40%"></div>
+                    </div>
+                    <!-- Règles du mot de passe -->
+                    <ul class="list-unstyled mt-2" style="font-size:0.75rem; color:var(--ef-text-muted);">
+                      <li><i class="bi bi-check text-success me-1"></i>Au moins 8 caractères</li>
+                      <li><i class="bi bi-check text-success me-1"></i>Une lettre majuscule</li>
+                      <li><i class="bi bi-x text-danger me-1"></i>Un chiffre ou symbole</li>
+                    </ul>
+                  </div>
+
+                  <!-- Champ confirmation du nouveau mot de passe -->
+                  <div class="mb-4">
+                    <label for="reset-confirm" class="form-label small fw-600">Confirmer le mot de passe</label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                      <input type="password" class="form-control" id="reset-confirm" placeholder="Répétez le mot de passe" required>
+                    </div>
+                  </div>
+
+                  <!-- Bouton de confirmation du nouveau mot de passe -->
+                  <button type="submit" class="btn btn-success w-100 fw-600">
+                    <i class="bi bi-check-lg me-2"></i>Confirmer le mot de passe
+                  </button>
+                </form>
+
+                <!-- Lien retour vers la connexion -->
+                <p class="text-center mt-3 small mb-0">
+                  <a href="#form-login" class="text-success fw-600">
+                    <i class="bi bi-arrow-left me-1"></i>Retour à la connexion
+                  </a>
+                </p>
+              </div>
+            </div>
+
+          </div><!-- fin .row des 4 formulaires -->
+        </div><!-- fin colonne droite -->
+      </div><!-- fin .row principale -->
+    </div><!-- fin .container -->
+  </div><!-- fin .auth-wrapper -->
+
+  <!-- Script Bootstrap 5 avec Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

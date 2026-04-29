@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document HTML5 -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 -->
+  <meta charset="UTF-8">
+  <!-- Viewport responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Titre de l'onglet -->
+  <title>EventFreeka — Commentaires (Molécule & Organisme)</title>
+  <!-- Thème Bootswatch Flatly -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Styles personnalisés EventFreeka -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar de navigation du kit -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary ef-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Event<span>Freeka</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navKit" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navKit">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid me-1"></i>Kit UI</a></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm px-3" href="authentification_form.html">Connexion</a></li>
+          <li class="nav-item"><a class="btn btn-success btn-sm px-3" href="authentification_form.html">S'inscrire</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Petite bannière de page -->
+  <section class="ef-banner-page">
+    <div class="page-bg" style="background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1400');"></div>
+    <div class="container page-content">
+      <h2><i class="bi bi-chat-square-dots me-2" style="color:var(--ef-accent);"></i>Commentaires</h2>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Kit UI</a></li>
+          <li class="breadcrumb-item active">Molécule & Organisme — Commentaires</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <main class="container py-5">
+
+    <!-- Lien retour au kit -->
+    <a href="index.html" class="back-to-kit"><i class="bi bi-arrow-left"></i>Retour au kit UI</a>
+
+    <!-- En-tête de la page -->
+    <span class="section-tag"><i class="bi bi-bounding-box"></i>Molécule + Organisme</span>
+    <h1 class="section-title">Commentaires</h1>
+    <p class="section-subtitle">La molécule "commentaire" unitaire, puis l'organisme "section de commentaires" complet avec formulaire.</p>
+
+    <div class="row g-5">
+
+      <!-- ======================================================== -->
+      <!-- COLONNE GAUCHE : Démonstration des composants           -->
+      <!-- ======================================================== -->
+      <div class="col-lg-8">
+
+        <!-- ====================================================== -->
+        <!-- MOLÉCULE : COMMENTAIRE INDIVIDUEL                       -->
+        <!-- ====================================================== -->
+        <div class="component-demo">
+          <h4 class="fw-700 mb-1">Molécule — Commentaire individuel</h4>
+          <p class="text-muted small mb-4">Un seul commentaire : avatar, nom de l'auteur, heure de publication et contenu.</p>
+
+          <!-- Exemple de commentaire seul (molécule isolée) -->
+          <div class="ef-comment">
+            <!-- Avatar de l'auteur du commentaire -->
+            <img src="https://i.pravatar.cc/88?img=5" alt="Sophie Martin" class="comment-avatar">
+            <!-- Bulle de commentaire -->
+            <div class="comment-bubble">
+              <!-- En-tête : nom + heure -->
+              <div class="comment-header">
+                <span class="comment-author">Sophie Martin</span>
+                <span class="comment-time"><i class="bi bi-clock me-1"></i>Il y a 2 heures</span>
+              </div>
+              <!-- Corps du commentaire -->
+              <p class="comment-text">
+                Un événement absolument incroyable ! L'ambiance était au rendez-vous, la scénographie
+                était sublime et les artistes ont mis une énergie folle. Je recommande vivement à
+                tous les amateurs de musique live. On reviendra l'année prochaine sans hésiter !
+              </p>
+              <!-- Actions sur le commentaire (like, répondre) -->
+              <div class="d-flex gap-3 mt-2" style="font-size:0.82rem;">
+                <button class="btn btn-link btn-sm p-0 text-success fw-600">
+                  <i class="bi bi-hand-thumbs-up me-1"></i>12 J'aime
+                </button>
+                <button class="btn btn-link btn-sm p-0 text-muted fw-600">
+                  <i class="bi bi-reply me-1"></i>Répondre
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Séparateur -->
+        <hr class="my-4">
+
+        <!-- ====================================================== -->
+        <!-- ORGANISME : SECTION COMMENTAIRES COMPLÈTE              -->
+        <!-- Contient : liste de commentaires + formulaire ajout    -->
+        <!-- ====================================================== -->
+        <div class="component-demo">
+          <h4 class="fw-700 mb-1">Organisme — Section commentaires</h4>
+          <p class="text-muted small mb-4">
+            Organisme complet : titre, liste de commentaires (molécules), séparateur,
+            formulaire de nouveau commentaire avec textarea et bouton.
+          </p>
+
+          <!-- Organisme "section de commentaires" -->
+          <div class="ef-comments-section">
+
+            <!-- Titre de la section avec compteur -->
+            <h4>
+              <i class="bi bi-chat-square-dots me-2 text-success"></i>
+              Commentaires
+              <span class="badge bg-success ms-2" style="font-size:0.75rem;">4</span>
+            </h4>
+
+            <!-- -------------------------------------------------- -->
+            <!-- COMMENTAIRE 1 : Sophie Martin                       -->
+            <!-- -------------------------------------------------- -->
+            <div class="ef-comment">
+              <img src="https://i.pravatar.cc/88?img=5" alt="Sophie Martin" class="comment-avatar">
+              <div class="comment-bubble">
+                <div class="comment-header">
+                  <span class="comment-author">Sophie Martin</span>
+                  <span class="comment-time"><i class="bi bi-clock me-1"></i>Il y a 2 heures</span>
+                </div>
+                <p class="comment-text">
+                  Un événement absolument incroyable ! L'ambiance était au rendez-vous et les artistes
+                  ont mis une énergie folle. Je recommande vivement à tous les amateurs de musique live.
+                </p>
+                <div class="d-flex gap-3 mt-2" style="font-size:0.82rem;">
+                  <button class="btn btn-link btn-sm p-0 text-success fw-600"><i class="bi bi-hand-thumbs-up me-1"></i>12</button>
+                  <button class="btn btn-link btn-sm p-0 text-muted fw-600"><i class="bi bi-reply me-1"></i>Répondre</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- -------------------------------------------------- -->
+            <!-- COMMENTAIRE 2 : Lucas Bernard (avec réponse)        -->
+            <!-- -------------------------------------------------- -->
+            <div class="ef-comment">
+              <img src="https://i.pravatar.cc/88?img=12" alt="Lucas Bernard" class="comment-avatar">
+              <div class="comment-bubble">
+                <div class="comment-header">
+                  <span class="comment-author">Lucas Bernard</span>
+                  <span class="comment-time"><i class="bi bi-clock me-1"></i>Il y a 5 heures</span>
+                </div>
+                <p class="comment-text">
+                  Très bonne organisation ! Le site était bien aménagé, les files d'attente rapides.
+                  Seul bémol : le son un peu fort au fond de la salle. Mais dans l'ensemble, super expérience !
+                </p>
+                <div class="d-flex gap-3 mt-2" style="font-size:0.82rem;">
+                  <button class="btn btn-link btn-sm p-0 text-success fw-600"><i class="bi bi-hand-thumbs-up me-1"></i>7</button>
+                  <button class="btn btn-link btn-sm p-0 text-muted fw-600"><i class="bi bi-reply me-1"></i>Répondre</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Réponse imbriquée au commentaire de Lucas -->
+            <div class="ef-comment ms-5">
+              <!-- Avatar de l'auteur de la réponse -->
+              <img src="https://i.pravatar.cc/88?img=47" alt="Amina Diallo" class="comment-avatar" style="width:36px; height:36px;">
+              <div class="comment-bubble" style="border-left: 3px solid var(--ef-accent);">
+                <div class="comment-header">
+                  <span class="comment-author">Amina Diallo <span class="badge bg-success-subtle text-success ms-1" style="font-size:0.65rem;">Organisatrice</span></span>
+                  <span class="comment-time"><i class="bi bi-clock me-1"></i>Il y a 4 heures</span>
+                </div>
+                <!-- Texte de la réponse -->
+                <p class="comment-text">
+                  Merci Lucas ! Nous avons noté le problème de son et nous y travaillerons pour la prochaine édition. 😊
+                </p>
+              </div>
+            </div>
+
+            <!-- -------------------------------------------------- -->
+            <!-- COMMENTAIRE 3 : Karim Benali                        -->
+            <!-- -------------------------------------------------- -->
+            <div class="ef-comment">
+              <img src="https://i.pravatar.cc/88?img=60" alt="Karim Benali" class="comment-avatar">
+              <div class="comment-bubble">
+                <div class="comment-header">
+                  <span class="comment-author">Karim Benali</span>
+                  <span class="comment-time"><i class="bi bi-clock me-1"></i>Hier à 21h30</span>
+                </div>
+                <p class="comment-text">
+                  La programmation artistique était de très haut niveau cette année. Mention spéciale
+                  pour l'artiste de clôture, un moment magique ! Vivement la prochaine édition.
+                </p>
+                <div class="d-flex gap-3 mt-2" style="font-size:0.82rem;">
+                  <button class="btn btn-link btn-sm p-0 text-success fw-600"><i class="bi bi-hand-thumbs-up me-1"></i>24</button>
+                  <button class="btn btn-link btn-sm p-0 text-muted fw-600"><i class="bi bi-reply me-1"></i>Répondre</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Séparateur avec texte "Laisser un commentaire" -->
+            <div class="comment-divider">
+              <i class="bi bi-pencil me-1"></i>Votre commentaire
+            </div>
+
+            <!-- -------------------------------------------------- -->
+            <!-- FORMULAIRE : AJOUTER UN COMMENTAIRE                 -->
+            <!-- -------------------------------------------------- -->
+            <div class="d-flex gap-3">
+              <!-- Avatar de l'utilisateur connecté -->
+              <img src="https://i.pravatar.cc/88?img=25" alt="Moi" class="comment-avatar flex-shrink-0">
+              <!-- Formulaire de saisie -->
+              <div class="flex-1 w-100">
+                <!-- Textarea pour la saisie du commentaire -->
+                <textarea
+                  class="form-control mb-2"
+                  rows="3"
+                  placeholder="Partagez votre expérience de l'événement..."
+                  aria-label="Votre commentaire"></textarea>
+                <!-- Options et bouton de soumission -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <!-- Boutons de formatage (optionnels) -->
+                  <div class="d-flex gap-2" style="font-size:0.85rem; color:var(--ef-text-muted);">
+                    <button class="btn btn-sm btn-outline-secondary py-0 px-2" title="Gras"><i class="bi bi-type-bold"></i></button>
+                    <button class="btn btn-sm btn-outline-secondary py-0 px-2" title="Italique"><i class="bi bi-type-italic"></i></button>
+                    <button class="btn btn-sm btn-outline-secondary py-0 px-2" title="Emoji"><i class="bi bi-emoji-smile"></i></button>
+                  </div>
+                  <!-- Bouton de publication du commentaire -->
+                  <button class="btn btn-success btn-sm px-4 fw-600">
+                    <i class="bi bi-send me-1"></i>Commenter
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- fin ef-comments-section -->
+        </div><!-- fin component-demo organisme -->
+
+      </div><!-- fin colonne gauche -->
+
+      <!-- ======================================================== -->
+      <!-- COLONNE DROITE : Documentation                           -->
+      <!-- ======================================================== -->
+      <div class="col-lg-4">
+        <div class="ef-resource-section position-sticky" style="top:80px;">
+          <h5 class="fw-700 mb-3">Structure du composant</h5>
+
+          <!-- Molécule commentaire -->
+          <h6 class="text-success fw-600 mb-2"><i class="bi bi-bounding-box me-1"></i>Molécule : Commentaire</h6>
+          <ul class="list-unstyled small mb-4">
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Avatar circulaire de l'auteur</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Nom de l'auteur</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Heure de publication</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Texte du commentaire</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Boutons J'aime / Répondre</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Réponse imbriquée (indent)</li>
+          </ul>
+
+          <!-- Organisme section commentaires -->
+          <h6 class="text-primary fw-600 mb-2"><i class="bi bi-boxes me-1"></i>Organisme : Section</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Titre + compteur de commentaires</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Liste de molécules commentaire</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Séparateur avec texte</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Textarea de saisie</li>
+            <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Boutons de formatage</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Bouton "Commenter"</li>
+          </ul>
+        </div>
+      </div>
+
+    </div><!-- fin row -->
+  </main>
+
+  <!-- Footer simplifié -->
+  <footer class="ef-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4"><div class="fs-5 fw-bold text-white mb-2">Event<span class="text-success">Freeka</span></div><p class="small">La plateforme de référence pour les événements.</p><div class="social-icons"><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></div></div>
+        <div class="col-lg-2 col-6"><h6>Navigation</h6><ul><li><a href="index.html">Accueil</a></li><li><a href="#">Événements</a></li></ul></div>
+        <div class="col-lg-2 col-6"><h6>Mon compte</h6><ul><li><a href="authentification_form.html">Connexion</a></li><li><a href="authentification_form.html">Inscription</a></li></ul></div>
+        <div class="col-lg-4"><h6>Newsletter</h6><p class="small">Les meilleurs événements chaque semaine.</p><div class="input-group"><input type="email" class="form-control form-control-sm" placeholder="votre@email.com"><button class="btn btn-success btn-sm">OK</button></div></div>
+      </div>
+      <div class="footer-bottom"><p class="mb-0">&copy; 2026 EventFreeka · Bootstrap 5 + Bootswatch Flatly</p></div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5 avec Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

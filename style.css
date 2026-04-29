@@ -1,0 +1,1008 @@
+/* ================================================================ */
+/* style.css — Feuille de style globale EventFreeka                 */
+/* Complète le thème Bootswatch Flatly (Bootstrap 5)                */
+/* Auteur : EventFreeka UI Kit                                       */
+/* ================================================================ */
+
+/* --- Importation de la police Poppins depuis Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================================================================ */
+/* VARIABLES CSS — Charte graphique EventFreeka                      */
+/* ================================================================ */
+:root {
+  --ef-font: 'Poppins', sans-serif;                   /* Police principale de l'application */
+  --ef-primary: #2C3E50;                              /* Bleu nuit : couleur principale */
+  --ef-accent: #18BC9C;                               /* Vert teal : couleur d'accentuation (Flatly) */
+  --ef-accent-hover: #15a589;                         /* Vert teal foncé : accent au survol */
+  --ef-bg-light: #f4f6f8;                             /* Fond global gris très clair */
+  --ef-bg-white: #ffffff;                             /* Fond blanc pour les composants */
+  --ef-border: #dee2e6;                               /* Couleur des bordures légères */
+  --ef-text-muted: #7f8c8d;                           /* Texte gris discret pour sous-titres */
+  --ef-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.07);     /* Ombre légère */
+  --ef-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);    /* Ombre moyenne */
+  --ef-shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);    /* Ombre prononcée */
+  --ef-radius: 10px;                                  /* Rayon de bordure standard */
+  --ef-radius-lg: 16px;                               /* Rayon de bordure large */
+  --ef-transition: 0.3s ease;                         /* Durée de transition globale */
+}
+
+/* ================================================================ */
+/* BASE — Styles fondamentaux du document                            */
+/* ================================================================ */
+
+/* --- Réinitialisation des marges/padding par défaut du navigateur --- */
+*, *::before, *::after {
+  box-sizing: border-box; /* Inclut padding et border dans le calcul de la taille */
+}
+
+/* --- Style de base du body --- */
+body {
+  font-family: var(--ef-font);          /* Application de la police Poppins */
+  background-color: var(--ef-bg-light); /* Fond gris clair pour tout le site */
+  color: var(--ef-primary);             /* Couleur de texte par défaut */
+  line-height: 1.7;                     /* Hauteur de ligne pour une bonne lisibilité */
+}
+
+/* ================================================================ */
+/* NAVBAR — Barre de navigation principale                           */
+/* ================================================================ */
+
+/* --- Conteneur de la navbar --- */
+.ef-navbar {
+  padding: 0.6rem 0;                    /* Padding vertical réduit pour compacité */
+  box-shadow: var(--ef-shadow-sm);      /* Légère ombre sous la navbar */
+}
+
+/* --- Logo texte "EventFreeka" dans la navbar --- */
+.ef-navbar .navbar-brand {
+  font-size: 1.4rem;                    /* Taille du logo légèrement grande */
+  font-weight: 700;                     /* Très gras pour impacter visuellement */
+  letter-spacing: -0.02em;             /* Légèrement condensé pour le logo */
+}
+
+/* --- Mot "Freeka" en couleur accent dans le logo --- */
+.ef-navbar .navbar-brand span {
+  color: var(--ef-accent);             /* Couleur teal pour contraste et identité */
+}
+
+/* --- Lien de navigation actif --- */
+.ef-navbar .nav-link.active {
+  font-weight: 600;                     /* Gras pour indiquer la page courante */
+}
+
+/* ================================================================ */
+/* FOOTER — Pied de page principal                                   */
+/* ================================================================ */
+
+/* --- Bloc footer principal --- */
+.ef-footer {
+  background-color: var(--ef-primary); /* Fond bleu foncé pour contraster avec le contenu */
+  color: rgba(255, 255, 255, 0.75);    /* Texte blanc semi-transparent pour douceur */
+  padding: 3.5rem 0 0;                 /* Grand padding en haut, zéro en bas (géré par footer-bottom) */
+}
+
+/* --- Titres de colonnes dans le footer (ex : "Navigation", "Compte") --- */
+.ef-footer h6 {
+  color: #ffffff;                       /* Blanc pur pour les titres de colonne */
+  font-weight: 600;                     /* Semi-gras pour la hiérarchie */
+  text-transform: uppercase;           /* Majuscules pour l'aspect catégorie */
+  font-size: 0.78rem;                   /* Petite taille pour les rubriques */
+  letter-spacing: 0.12em;              /* Espacement pour lisibilité en majuscules */
+  margin-bottom: 1.1rem;               /* Espace sous le titre avant les liens */
+}
+
+/* --- Listes de liens dans les colonnes du footer --- */
+.ef-footer ul {
+  list-style: none;                     /* Supprime les puces par défaut */
+  padding-left: 0;                      /* Supprime le décalage gauche par défaut */
+  margin: 0;                            /* Supprime les marges par défaut */
+}
+
+/* --- Lien de navigation dans le footer --- */
+.ef-footer ul li a {
+  color: rgba(255, 255, 255, 0.65);    /* Blanc à 65% de transparence */
+  text-decoration: none;               /* Supprime le soulignement */
+  font-size: 0.88rem;                   /* Légèrement plus petit que le corps */
+  line-height: 2.3;                     /* Grand interligne pour faciliter les clics */
+  display: block;                       /* Bloc pour que toute la ligne soit cliquable */
+  transition: color var(--ef-transition); /* Transition douce sur la couleur */
+}
+
+/* --- Lien footer au survol : passe en accent --- */
+.ef-footer ul li a:hover {
+  color: var(--ef-accent);             /* Couleur teal au survol */
+}
+
+/* --- Conteneur des icônes de réseaux sociaux --- */
+.ef-footer .social-icons {
+  display: flex;                        /* Flexbox pour aligner les icônes horizontalement */
+  gap: 0.5rem;                          /* Espace uniforme entre les icônes */
+  margin-top: 1rem;                     /* Espace au-dessus des icônes */
+}
+
+/* --- Bouton circulaire pour chaque réseau social --- */
+.ef-footer .social-icons a {
+  display: inline-flex;                 /* Flex pour centrer l'icône parfaitement */
+  align-items: center;                  /* Centrage vertical */
+  justify-content: center;             /* Centrage horizontal */
+  width: 38px;                          /* Largeur fixe du cercle */
+  height: 38px;                         /* Hauteur fixe du cercle */
+  background: rgba(255, 255, 255, 0.1); /* Fond blanc très léger */
+  border-radius: 50%;                   /* Forme circulaire parfaite */
+  color: white;                         /* Icône en blanc */
+  font-size: 1rem;                      /* Taille de l'icône */
+  text-decoration: none;               /* Pas de soulignement */
+  transition: all var(--ef-transition); /* Transition douce sur tous les effets */
+}
+
+/* --- Icône réseau social au survol : fond accent + élévation --- */
+.ef-footer .social-icons a:hover {
+  background: var(--ef-accent);        /* Fond teal au survol */
+  transform: translateY(-3px);         /* Légère élévation pour effet interactif */
+}
+
+/* --- Barre de copyright en bas du footer --- */
+.ef-footer .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12); /* Séparateur très discret */
+  padding: 1.25rem 0;                  /* Padding vertical équilibré */
+  margin-top: 2.5rem;                  /* Espace au-dessus du séparateur */
+  font-size: 0.82rem;                   /* Petit texte pour le copyright */
+  text-align: center;                   /* Centré horizontalement */
+  color: rgba(255, 255, 255, 0.5);     /* Très discret */
+}
+
+/* ================================================================ */
+/* AUTHENTIFICATION — Formulaires de connexion/inscription           */
+/* ================================================================ */
+
+/* --- Wrapper plein écran pour centrer le formulaire --- */
+.auth-wrapper {
+  min-height: 100vh;                    /* Occupe toute la hauteur du viewport */
+  display: flex;                        /* Flexbox pour le centrage */
+  align-items: center;                  /* Centrage vertical */
+  justify-content: center;             /* Centrage horizontal */
+  background: linear-gradient(135deg, #1a2a3a 0%, var(--ef-primary) 55%, #3d7a8a 100%); /* Dégradé foncé */
+  padding: 2rem 1rem;                   /* Padding pour les petits écrans */
+}
+
+/* --- Carte blanche qui contient le formulaire --- */
+.auth-card {
+  width: 100%;                          /* Prend toute la largeur disponible */
+  max-width: 440px;                     /* Largeur maximale sur grands écrans */
+  background: white;                    /* Fond blanc pour contraster avec le wrapper */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis pour modernité */
+  box-shadow: var(--ef-shadow-lg);      /* Ombre forte pour effet de profondeur */
+  padding: 2.5rem 2rem;                /* Espacement intérieur généreux */
+}
+
+/* --- Logo texte dans l'en-tête du formulaire --- */
+.auth-logo {
+  text-align: center;                   /* Centré horizontalement */
+  font-size: 1.6rem;                    /* Grande taille pour impact visuel */
+  font-weight: 700;                     /* Très gras */
+  color: var(--ef-primary);             /* Couleur principale */
+  margin-bottom: 0.5rem;               /* Espace sous le logo */
+}
+
+/* --- Mot "Freeka" coloré dans le logo d'auth --- */
+.auth-logo span {
+  color: var(--ef-accent);             /* Couleur teal pour cohérence avec la navbar */
+}
+
+/* --- Titre principal du formulaire (ex : "Connexion") --- */
+.auth-card h2 {
+  font-size: 1.4rem;                    /* Grande mais pas exagérée */
+  font-weight: 600;                     /* Semi-gras */
+  text-align: center;                   /* Centré */
+  margin-bottom: 0.25rem;              /* Petite marge avant le sous-titre */
+}
+
+/* --- Sous-titre / description du formulaire --- */
+.auth-subtitle {
+  font-size: 0.88rem;                   /* Légèrement plus petit */
+  color: var(--ef-text-muted);          /* Gris pour discrétion */
+  text-align: center;                   /* Centré */
+  margin-bottom: 1.75rem;              /* Espace avant le formulaire */
+}
+
+/* --- Champ de formulaire d'auth en focus --- */
+.auth-card .form-control:focus {
+  border-color: var(--ef-accent);      /* Bordure accent en focus */
+  box-shadow: 0 0 0 0.2rem rgba(24, 188, 156, 0.2); /* Lueur verte légère */
+}
+
+/* ================================================================ */
+/* BANNIÈRES — Hero et page intérieure                               */
+/* ================================================================ */
+
+/* --- Grande bannière hero pour la page d'accueil --- */
+.ef-banner-hero {
+  position: relative;                   /* Nécessaire pour positionner l'overlay */
+  min-height: 540px;                    /* Hauteur minimale imposante */
+  display: flex;                        /* Flexbox pour centrer le contenu */
+  align-items: center;                  /* Centrage vertical du contenu */
+  overflow: hidden;                     /* Cache ce qui dépasse (image, overlay) */
+  color: white;                         /* Tout le texte en blanc */
+}
+
+/* --- Image d'arrière-plan du hero (plein écran) --- */
+.ef-banner-hero .hero-bg {
+  position: absolute;                   /* Superposé derrière le contenu */
+  inset: 0;                             /* Raccourci pour top/right/bottom/left: 0 */
+  background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1400'); /* Image de concert */
+  background-size: cover;              /* Couvre tout l'espace disponible */
+  background-position: center;         /* Centrage de l'image */
+  opacity: 0.25;                        /* Très transparente pour ne pas gêner la lisibilité */
+}
+
+/* --- Dégradé sombre par-dessus l'image pour lisibilité --- */
+.ef-banner-hero .hero-overlay {
+  position: absolute;                   /* Superposé sur l'image */
+  inset: 0;                             /* Couvre tout le hero */
+  background: linear-gradient(100deg, rgba(26, 42, 58, 0.95) 0%, rgba(44, 62, 80, 0.6) 60%, rgba(24, 188, 156, 0.3) 100%); /* Dégradé directionnel */
+}
+
+/* --- Contenu textuel du hero (au-dessus de l'overlay) --- */
+.ef-banner-hero .hero-content {
+  position: relative;                   /* Au-dessus des éléments positionnés en absolu */
+  z-index: 2;                           /* Z-index élevé pour rester visible */
+  padding: 4rem 0;                      /* Padding vertical pour respirer */
+}
+
+/* --- Titre principal du hero (responsive via clamp) --- */
+.ef-banner-hero h1 {
+  font-size: clamp(1.8rem, 4.5vw, 3.4rem); /* Taille fluide qui s'adapte à l'écran */
+  font-weight: 700;                     /* Très gras pour impact maximum */
+  line-height: 1.2;                     /* Hauteur de ligne serrée pour les gros titres */
+  margin-bottom: 1.25rem;              /* Espace sous le titre */
+}
+
+/* --- Mot accent dans le titre hero --- */
+.ef-banner-hero h1 span {
+  color: var(--ef-accent);             /* Couleur teal pour mise en valeur */
+}
+
+/* --- Paragraphe d'accroche du hero --- */
+.ef-banner-hero p.lead {
+  font-size: 1.1rem;                    /* Légèrement plus grand pour l'accroche */
+  opacity: 0.9;                         /* Légère transparence pour hiérarchie */
+  max-width: 540px;                     /* Largeur max pour lisibilité (mesure idéale) */
+  margin-bottom: 2.25rem;              /* Espace avant les boutons CTA */
+}
+
+/* --- Petite bannière pour les pages intérieures (liste, détail...) --- */
+.ef-banner-page {
+  position: relative;                   /* Pour l'overlay et le z-index */
+  min-height: 200px;                    /* Plus basse que le hero */
+  display: flex;                        /* Flexbox pour centrage vertical */
+  align-items: center;                  /* Centrage vertical du contenu */
+  background-color: var(--ef-primary); /* Fond foncé de base */
+  overflow: hidden;                     /* Cache les dépassements */
+  color: white;                         /* Texte blanc */
+}
+
+/* --- Image de fond de la petite bannière --- */
+.ef-banner-page .page-bg {
+  position: absolute;                   /* Superposé en arrière-plan */
+  inset: 0;                             /* Couvre toute la bannière */
+  background-size: cover;              /* Couvre tout */
+  background-position: center;         /* Centrée */
+  opacity: 0.12;                        /* Très discrète pour ne pas surcharger */
+}
+
+/* --- Contenu de la petite bannière (z-index élevé) --- */
+.ef-banner-page .page-content {
+  position: relative;                   /* Au-dessus de l'image */
+  z-index: 2;                           /* Visible au-dessus de l'overlay */
+  padding: 2.5rem 0;                    /* Padding vertical */
+}
+
+/* --- Titre de la petite bannière de page --- */
+.ef-banner-page h2 {
+  font-size: 2rem;                      /* Taille du titre de section */
+  font-weight: 700;                     /* Très gras */
+  margin-bottom: 0.5rem;               /* Espace avant le fil d'Ariane */
+}
+
+/* --- Fil d'Ariane (breadcrumb) dans la bannière de page --- */
+.ef-banner-page .breadcrumb {
+  background: transparent;             /* Fond transparent (supprime le fond Bootstrap) */
+  padding: 0;                           /* Pas de padding autour */
+  margin: 0;                            /* Pas de marge */
+}
+
+/* --- Lien dans le fil d'Ariane --- */
+.ef-banner-page .breadcrumb-item a {
+  color: var(--ef-accent);             /* Couleur teal pour les liens actifs */
+  text-decoration: none;               /* Pas de soulignement */
+}
+
+/* --- Séparateur du fil d'Ariane --- */
+.ef-banner-page .breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.5);     /* Séparateur "/" discret en blanc */
+}
+
+/* --- Élément actif (page courante) du fil d'Ariane --- */
+.ef-banner-page .breadcrumb-item.active {
+  color: rgba(255, 255, 255, 0.7);     /* Blanc semi-transparent pour la page courante */
+}
+
+/* ================================================================ */
+/* CARTES — Molécules de présentation de données                     */
+/* ================================================================ */
+
+/* --- Carte d'événement verticale --- */
+.ef-card-event {
+  background: white;                    /* Fond blanc */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis pour modernité */
+  overflow: hidden;                     /* Cache le dépassement de l'image (coins) */
+  border: none;                         /* Supprime la bordure Bootstrap par défaut */
+  box-shadow: var(--ef-shadow-sm);      /* Ombre légère au repos */
+  transition: all var(--ef-transition); /* Transition pour l'effet de survol */
+  height: 100%;                         /* Hauteur complète pour aligner les cartes en grille */
+  display: flex;                        /* Flexbox pour la structure interne */
+  flex-direction: column;               /* Empilement vertical */
+}
+
+/* --- Carte d'événement au survol : élévation et ombre plus forte --- */
+.ef-card-event:hover {
+  transform: translateY(-6px);          /* Légère élévation au survol */
+  box-shadow: var(--ef-shadow-md);      /* Ombre plus prononcée */
+}
+
+/* --- Conteneur de l'image et du badge de la carte --- */
+.ef-card-event .card-img-wrapper {
+  position: relative;                   /* Nécessaire pour positionner le badge */
+  overflow: hidden;                     /* Masque le zoom de l'image */
+}
+
+/* --- Image de couverture de la carte d'événement --- */
+.ef-card-event .card-img-top {
+  height: 200px;                        /* Hauteur fixe pour uniformité de la grille */
+  width: 100%;                          /* Pleine largeur de la carte */
+  object-fit: cover;                    /* Couvre l'espace sans déformer l'image */
+  transition: transform 0.4s ease;      /* Transition pour le zoom au survol */
+}
+
+/* --- Zoom de l'image au survol de la carte --- */
+.ef-card-event:hover .card-img-top {
+  transform: scale(1.05);               /* Zoom doux de l'image */
+}
+
+/* --- Badge de catégorie superposé sur l'image --- */
+.ef-card-event .category-badge {
+  position: absolute;                   /* Positionné par rapport au conteneur */
+  top: 0.75rem;                         /* Distance du bord haut de l'image */
+  left: 0.75rem;                        /* Distance du bord gauche de l'image */
+  font-size: 0.72rem;                   /* Petit texte */
+  font-weight: 600;                     /* Gras */
+  text-transform: uppercase;           /* Majuscules */
+  letter-spacing: 0.05em;              /* Léger espacement */
+}
+
+/* --- Corps de la carte d'événement --- */
+.ef-card-event .card-body {
+  padding: 1.25rem;                     /* Espacement intérieur confortable */
+  flex: 1;                              /* Prend l'espace restant (push footer en bas) */
+}
+
+/* --- Titre de l'événement dans la carte --- */
+.ef-card-event .card-title {
+  font-size: 1rem;                      /* Taille lisible */
+  font-weight: 600;                     /* Semi-gras pour la hiérarchie */
+  margin-bottom: 0.6rem;               /* Espace sous le titre */
+  line-height: 1.4;                     /* Hauteur de ligne pour les titres longs */
+}
+
+/* --- Ligne de métadonnée (icône + texte) dans la carte --- */
+.ef-card-event .card-meta {
+  font-size: 0.82rem;                   /* Petit texte pour les informations secondaires */
+  color: var(--ef-text-muted);          /* Gris pour hiérarchie visuelle */
+  display: flex;                        /* Flexbox pour aligner icône et texte */
+  align-items: center;                  /* Alignement vertical centré */
+  gap: 0.35rem;                         /* Espace entre l'icône et le texte */
+  margin-bottom: 0.4rem;               /* Espace entre les lignes de métadonnées */
+}
+
+/* --- Pied de la carte (prix + bouton) --- */
+.ef-card-event .card-footer {
+  background: transparent;             /* Fond transparent pour continuité visuelle */
+  border-top: 1px solid var(--ef-border); /* Séparateur subtil */
+  padding: 0.8rem 1.25rem;             /* Espacement équilibré */
+  display: flex;                        /* Flexbox pour séparer prix et bouton */
+  align-items: center;                  /* Alignement vertical */
+  justify-content: space-between;      /* Prix à gauche, bouton à droite */
+}
+
+/* --- Prix dans le pied de la carte d'événement --- */
+.ef-card-event .price {
+  font-weight: 700;                     /* Très gras pour mettre en valeur le prix */
+  color: var(--ef-accent);             /* Couleur teal pour le prix */
+  font-size: 1.05rem;                   /* Légèrement plus grand */
+}
+
+/* --- Gratuit en vert foncé --- */
+.ef-card-event .price.free {
+  color: #27ae60;                       /* Vert pour "Gratuit" */
+}
+
+/* --- Carte utilisateur/participant (format horizontal) --- */
+.ef-card-user {
+  background: white;                    /* Fond blanc */
+  border-radius: var(--ef-radius);     /* Coins arrondis */
+  border: 1px solid var(--ef-border);  /* Bordure légère Bootstrap supprimée */
+  box-shadow: var(--ef-shadow-sm);      /* Ombre légère */
+  transition: all var(--ef-transition); /* Transition douce */
+  overflow: hidden;                     /* Cache les dépassements */
+}
+
+/* --- Carte utilisateur au survol --- */
+.ef-card-user:hover {
+  box-shadow: var(--ef-shadow-md);      /* Ombre plus prononcée au survol */
+  border-color: var(--ef-accent);      /* Bordure teal au survol */
+  transform: translateY(-2px);         /* Légère élévation */
+}
+
+/* --- Photo de profil dans la carte utilisateur --- */
+.ef-card-user .user-avatar {
+  width: 64px;                          /* Largeur fixe du cercle avatar */
+  height: 64px;                         /* Hauteur fixe (carré pour border-radius) */
+  border-radius: 50%;                   /* Forme circulaire */
+  object-fit: cover;                    /* Remplit le cercle sans déformer */
+  border: 3px solid var(--ef-accent);  /* Bordure teal pour mise en valeur */
+  flex-shrink: 0;                       /* Ne rétrécit pas dans le flex */
+}
+
+/* --- Nom de l'utilisateur dans la carte --- */
+.ef-card-user .user-name {
+  font-weight: 600;                     /* Semi-gras */
+  font-size: 0.95rem;                   /* Taille légèrement réduite */
+  margin-bottom: 0.1rem;               /* Petite marge avant le rôle */
+}
+
+/* --- Rôle ou description courte de l'utilisateur --- */
+.ef-card-user .user-role {
+  font-size: 0.8rem;                    /* Petite police pour info secondaire */
+  color: var(--ef-text-muted);          /* Gris discret */
+  margin-bottom: 0.25rem;              /* Espace avant la bio */
+}
+
+/* --- Bio courte de l'utilisateur --- */
+.ef-card-user .user-bio {
+  font-size: 0.82rem;                   /* Très petit pour la bio */
+  color: #4a5568;                       /* Gris foncé */
+  line-height: 1.5;                     /* Hauteur de ligne confortable */
+}
+
+/* --- Carte de ville (image pleine avec overlay texte) --- */
+.ef-card-city {
+  position: relative;                   /* Pour l'overlay et le texte superposés */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis */
+  overflow: hidden;                     /* Masque les coins de l'image */
+  cursor: pointer;                      /* Curseur pointer pour indiquer l'interactivité */
+  height: 200px;                        /* Hauteur fixe pour uniformité */
+  box-shadow: var(--ef-shadow-sm);      /* Ombre légère */
+  transition: all var(--ef-transition); /* Transition douce */
+}
+
+/* --- Carte de ville au survol --- */
+.ef-card-city:hover {
+  box-shadow: var(--ef-shadow-md);      /* Ombre plus prononcée */
+}
+
+/* --- Image de la ville --- */
+.ef-card-city img {
+  width: 100%;                          /* Pleine largeur */
+  height: 100%;                         /* Pleine hauteur */
+  object-fit: cover;                    /* Remplit sans déformer */
+  transition: transform 0.5s ease;      /* Transition lente pour le zoom */
+}
+
+/* --- Zoom doux de l'image au survol de la carte ville --- */
+.ef-card-city:hover img {
+  transform: scale(1.08);               /* Zoom de 8% au survol */
+}
+
+/* --- Dégradé sombre en bas pour lisibilité du texte --- */
+.ef-card-city .city-overlay {
+  position: absolute;                   /* Superposé sur l'image */
+  bottom: 0;                            /* Collé en bas de la carte */
+  left: 0;                              /* Bord gauche */
+  right: 0;                             /* Bord droit */
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent); /* Dégradé du bas vers le haut */
+  padding: 1rem 1.1rem;                /* Espacement intérieur */
+  color: white;                         /* Texte blanc */
+}
+
+/* --- Nom de la ville affiché sur l'image --- */
+.ef-card-city .city-name {
+  font-weight: 700;                     /* Très gras pour impact */
+  font-size: 1.1rem;                    /* Taille lisible */
+  margin-bottom: 0.1rem;               /* Petite marge avant le sous-titre */
+}
+
+/* --- Nombre d'événements de la ville --- */
+.ef-card-city .city-events-count {
+  font-size: 0.8rem;                    /* Petite police */
+  opacity: 0.85;                        /* Légèrement transparent */
+}
+
+/* ================================================================ */
+/* COMMENTAIRES — Molécule et organisme section commentaires         */
+/* ================================================================ */
+
+/* --- Conteneur d'un commentaire individuel --- */
+.ef-comment {
+  display: flex;                        /* Flexbox : avatar à gauche, bulle à droite */
+  gap: 0.85rem;                         /* Espace entre l'avatar et la bulle */
+  margin-bottom: 1.4rem;               /* Espace entre les commentaires */
+}
+
+/* --- Avatar circulaire de l'auteur du commentaire --- */
+.ef-comment .comment-avatar {
+  width: 44px;                          /* Largeur fixe */
+  height: 44px;                         /* Hauteur fixe pour le cercle */
+  border-radius: 50%;                   /* Forme circulaire */
+  object-fit: cover;                    /* Remplit sans déformer */
+  flex-shrink: 0;                       /* Ne rétrécit pas en flex */
+  border: 2px solid var(--ef-border);  /* Bordure légère */
+}
+
+/* --- Bulle de texte du commentaire --- */
+.ef-comment .comment-bubble {
+  background: white;                    /* Fond blanc */
+  border-radius: 0 var(--ef-radius) var(--ef-radius) var(--ef-radius); /* Coin haut-gauche plat : effet bulle */
+  padding: 0.9rem 1.1rem;              /* Espacement intérieur équilibré */
+  box-shadow: var(--ef-shadow-sm);      /* Légère ombre */
+  border: 1px solid var(--ef-border);  /* Bordure subtile */
+  flex: 1;                              /* Prend tout l'espace horizontal disponible */
+}
+
+/* --- En-tête de la bulle (nom + heure) --- */
+.ef-comment .comment-header {
+  display: flex;                        /* Flexbox pour séparer nom et heure */
+  align-items: center;                  /* Alignement vertical */
+  justify-content: space-between;      /* Nom à gauche, heure à droite */
+  margin-bottom: 0.45rem;              /* Espace avant le texte */
+}
+
+/* --- Nom de l'auteur du commentaire --- */
+.ef-comment .comment-author {
+  font-weight: 600;                     /* Semi-gras */
+  font-size: 0.9rem;                    /* Légèrement réduit */
+  color: var(--ef-primary);             /* Couleur principale */
+}
+
+/* --- Heure de publication du commentaire --- */
+.ef-comment .comment-time {
+  font-size: 0.76rem;                   /* Très petit pour discrétion */
+  color: var(--ef-text-muted);          /* Gris */
+}
+
+/* --- Corps du commentaire --- */
+.ef-comment .comment-text {
+  font-size: 0.9rem;                    /* Légèrement réduit */
+  color: #4a5568;                       /* Gris foncé pour la lisibilité */
+  line-height: 1.65;                    /* Hauteur de ligne confortable */
+  margin: 0;                            /* Pas de marge par défaut */
+}
+
+/* --- Organisme "section commentaires" --- */
+.ef-comments-section {
+  background: var(--ef-bg-light);       /* Fond gris clair pour différencier du reste */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis */
+  padding: 2rem;                        /* Espacement intérieur généreux */
+}
+
+/* --- Titre de la section commentaires --- */
+.ef-comments-section > h4 {
+  font-weight: 700;                     /* Très gras */
+  margin-bottom: 1.75rem;              /* Espace avant les commentaires */
+}
+
+/* --- Séparateur entre commentaires existants et formulaire --- */
+.ef-comments-section .comment-divider {
+  display: flex;                        /* Flexbox pour aligner lignes et texte */
+  align-items: center;                  /* Alignement vertical */
+  gap: 1rem;                            /* Espace entre ligne et texte */
+  margin: 1.5rem 0;                     /* Marges verticales */
+  color: var(--ef-text-muted);          /* Gris discret */
+  font-size: 0.85rem;                   /* Petit texte */
+}
+
+/* --- Lignes horizontales du séparateur avec texte --- */
+.ef-comments-section .comment-divider::before,
+.ef-comments-section .comment-divider::after {
+  content: '';                          /* Pseudo-éléments vides */
+  flex: 1;                              /* Prennent l'espace restant */
+  height: 1px;                          /* Ligne fine */
+  background: var(--ef-border);         /* Couleur de bordure */
+}
+
+/* --- Textarea pour saisir un nouveau commentaire --- */
+.ef-comments-section textarea.form-control {
+  border-radius: var(--ef-radius);     /* Coins arrondis */
+  border: 1px solid var(--ef-border);  /* Bordure légère */
+  resize: vertical;                     /* Redimensionnable uniquement en hauteur */
+  font-size: 0.9rem;                    /* Légèrement petit */
+  font-family: var(--ef-font);          /* Police Poppins */
+}
+
+/* --- Textarea en focus --- */
+.ef-comments-section textarea.form-control:focus {
+  border-color: var(--ef-accent);      /* Bordure teal en focus */
+  box-shadow: 0 0 0 0.2rem rgba(24, 188, 156, 0.2); /* Lueur verte */
+}
+
+/* ================================================================ */
+/* PRÉSENTATION RESSOURCE — Page de détail d'un événement           */
+/* ================================================================ */
+
+/* --- Conteneur de section de présentation --- */
+.ef-resource-section {
+  background: white;                    /* Fond blanc */
+  border-radius: var(--ef-radius-lg);  /* Coins arrondis */
+  padding: 2rem;                        /* Espacement intérieur */
+  box-shadow: var(--ef-shadow-sm);      /* Ombre légère */
+  margin-bottom: 1.5rem;               /* Espace entre les sections */
+}
+
+/* --- Image principale de la ressource (événement) --- */
+.ef-resource-main-img {
+  width: 100%;                          /* Pleine largeur de la colonne */
+  height: 380px;                        /* Hauteur fixe imposante */
+  object-fit: cover;                    /* Remplit sans déformer */
+  border-radius: var(--ef-radius);     /* Coins arrondis */
+}
+
+/* --- Carte d'informations (sidebar droite) --- */
+.ef-resource-info-card {
+  background: var(--ef-bg-light);       /* Fond gris clair pour différencier */
+  border-radius: var(--ef-radius);     /* Coins arrondis */
+  padding: 1.5rem;                      /* Espacement intérieur */
+  position: sticky;                     /* Reste visible lors du scroll */
+  top: 80px;                            /* Distance depuis le haut (sous la navbar) */
+}
+
+/* --- Ligne d'information (icône + label + valeur) --- */
+.ef-resource-info-row {
+  display: flex;                        /* Flexbox pour aligner icône et texte */
+  align-items: flex-start;             /* Alignement en haut */
+  gap: 0.8rem;                          /* Espace entre l'icône et le texte */
+  margin-bottom: 1rem;                  /* Espace entre les lignes */
+  padding-bottom: 1rem;                /* Padding bas pour le séparateur */
+  border-bottom: 1px solid var(--ef-border); /* Séparateur entre les infos */
+}
+
+/* --- Dernière ligne d'info : suppression du séparateur --- */
+.ef-resource-info-row:last-of-type {
+  margin-bottom: 0;                     /* Pas de marge finale */
+  padding-bottom: 0;                    /* Pas de padding final */
+  border-bottom: none;                  /* Pas de bordure finale */
+}
+
+/* --- Icône d'info (calendrier, lieu, prix...) --- */
+.ef-resource-info-row .info-icon {
+  font-size: 1.25rem;                   /* Taille de l'icône */
+  color: var(--ef-accent);             /* Couleur teal pour les icônes */
+  margin-top: 0.05rem;                  /* Légère correction d'alignement vertical */
+  flex-shrink: 0;                       /* Ne rétrécit pas */
+  width: 24px;                          /* Largeur fixe pour alignement */
+  text-align: center;                   /* Centré horizontalement */
+}
+
+/* --- Label de l'information (ex : "Date", "Lieu") --- */
+.ef-resource-info-row .info-label {
+  font-size: 0.75rem;                   /* Très petit */
+  font-weight: 600;                     /* Gras */
+  text-transform: uppercase;           /* Majuscules */
+  letter-spacing: 0.08em;              /* Espacement pour lisibilité en majuscules */
+  color: var(--ef-text-muted);          /* Gris pour hiérarchie */
+  margin-bottom: 0.15rem;              /* Espace avant la valeur */
+  display: block;                       /* Bloc pour stacking label/valeur */
+}
+
+/* --- Valeur de l'information (ex : "15 Jan 2026", "Paris") --- */
+.ef-resource-info-row .info-value {
+  font-size: 0.92rem;                   /* Légèrement réduit */
+  font-weight: 500;                     /* Medium */
+  color: var(--ef-primary);             /* Couleur principale */
+  line-height: 1.4;                     /* Hauteur de ligne */
+}
+
+/* ================================================================ */
+/* PRÉSENTATION D'ÉLÉMENTS — Sections alternées gauche/droite       */
+/* ================================================================ */
+
+/* --- Section de présentation d'un élément (texte + image) --- */
+.ef-feature-section {
+  padding: 5rem 0;                      /* Padding vertical généreux */
+}
+
+/* --- Alternance de fond pour les sections paires --- */
+.ef-feature-section.bg-alt {
+  background: white;                    /* Fond blanc pour les sections paires */
+}
+
+/* --- Image de la section feature --- */
+.ef-feature-img {
+  width: 100%;                          /* Pleine largeur de la colonne */
+  height: 380px;                        /* Hauteur fixe */
+  object-fit: cover;                    /* Remplit sans déformer */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis */
+  box-shadow: var(--ef-shadow-md);      /* Ombre prononcée pour profondeur */
+}
+
+/* --- Badge/étiquette de catégorie de la section --- */
+.ef-feature-label {
+  display: inline-block;               /* Inline pour s'adapter au contenu */
+  background: rgba(24, 188, 156, 0.1); /* Fond teal très transparent */
+  color: var(--ef-accent);             /* Texte teal */
+  font-size: 0.78rem;                   /* Petit texte */
+  font-weight: 600;                     /* Gras */
+  text-transform: uppercase;           /* Majuscules */
+  letter-spacing: 0.1em;               /* Espacement prononcé */
+  padding: 0.3rem 0.9rem;             /* Padding interne */
+  border-radius: 50px;                  /* Forme pilule */
+  margin-bottom: 1rem;                  /* Espace avant le titre */
+}
+
+/* --- Titre de la section feature --- */
+.ef-feature-section h2 {
+  font-size: 2rem;                      /* Titre de taille importante */
+  font-weight: 700;                     /* Très gras */
+  line-height: 1.3;                     /* Hauteur de ligne pour les titres */
+  margin-bottom: 1rem;                  /* Espace avant le texte */
+  color: var(--ef-primary);             /* Couleur principale */
+}
+
+/* --- Paragraphe descriptif de la section feature --- */
+.ef-feature-section p.feature-desc {
+  color: var(--ef-text-muted);          /* Gris pour hiérarchie */
+  font-size: 1rem;                      /* Taille standard */
+  line-height: 1.75;                    /* Hauteur de ligne confortable */
+  margin-bottom: 1.5rem;               /* Espace avant la liste */
+}
+
+/* --- Liste d'avantages/points clés --- */
+.ef-feature-list {
+  list-style: none;                     /* Supprime les puces */
+  padding: 0;                           /* Supprime le décalage */
+  margin-bottom: 2rem;                  /* Espace avant le bouton */
+}
+
+/* --- Élément de la liste d'avantages --- */
+.ef-feature-list li {
+  display: flex;                        /* Flexbox pour icône + texte */
+  align-items: center;                  /* Alignement vertical */
+  gap: 0.75rem;                         /* Espace entre l'icône et le texte */
+  margin-bottom: 0.8rem;               /* Espace entre les éléments */
+  font-size: 0.95rem;                   /* Taille légèrement réduite */
+  color: var(--ef-primary);             /* Couleur principale */
+}
+
+/* --- Icône de validation dans la liste d'avantages --- */
+.ef-feature-list .check-icon {
+  color: var(--ef-accent);             /* Vert teal pour "valide" */
+  font-size: 1.1rem;                    /* Légèrement plus grande que le texte */
+  flex-shrink: 0;                       /* Ne rétrécit pas */
+}
+
+/* ================================================================ */
+/* ORGANISME PERSONNALISÉ — Types de billets / Tarifs                */
+/* ================================================================ */
+
+/* --- Carte de type de billet (tarification) --- */
+.ef-ticket-card {
+  background: white;                    /* Fond blanc */
+  border-radius: var(--ef-radius-lg);  /* Coins très arrondis */
+  padding: 2rem 1.75rem;               /* Espacement intérieur généreux */
+  border: 2px solid var(--ef-border);  /* Bordure légère */
+  position: relative;                   /* Pour le badge "Populaire" en absolu */
+  transition: all var(--ef-transition); /* Transition douce pour tous les effets */
+  height: 100%;                         /* Hauteur complète pour uniformité */
+  display: flex;                        /* Flexbox pour structure interne */
+  flex-direction: column;               /* Empilement vertical */
+}
+
+/* --- Carte mise en avant (plan populaire) --- */
+.ef-ticket-card.featured {
+  border-color: var(--ef-accent);      /* Bordure teal pour différenciation */
+  box-shadow: 0 0 0 4px rgba(24, 188, 156, 0.12), var(--ef-shadow-md); /* Double ombre pour mise en valeur */
+}
+
+/* --- Survol sur toutes les cartes de billet --- */
+.ef-ticket-card:hover {
+  transform: translateY(-4px);          /* Légère élévation au survol */
+  box-shadow: var(--ef-shadow-md);      /* Ombre plus prononcée */
+}
+
+/* --- Badge "Populaire" flottant au-dessus de la carte --- */
+.ef-ticket-card .popular-badge {
+  position: absolute;                   /* Positionné par rapport à la carte */
+  top: -14px;                           /* Dépasse au-dessus de la carte */
+  left: 50%;                            /* Centré horizontalement */
+  transform: translateX(-50%);         /* Correction pour centrage parfait */
+  background: var(--ef-accent);         /* Fond teal */
+  color: white;                         /* Texte blanc */
+  font-size: 0.72rem;                   /* Très petit */
+  font-weight: 700;                     /* Très gras */
+  padding: 0.2rem 1.1rem;             /* Padding interne */
+  border-radius: 50px;                  /* Forme pilule */
+  letter-spacing: 0.08em;              /* Espacement des lettres */
+  text-transform: uppercase;           /* Majuscules */
+}
+
+/* --- Nom du type de billet (ex : "Standard", "VIP") --- */
+.ef-ticket-card .ticket-type {
+  font-size: 0.82rem;                   /* Petit texte */
+  font-weight: 700;                     /* Très gras */
+  text-transform: uppercase;           /* Majuscules */
+  letter-spacing: 0.12em;              /* Espacement pour lisibilité */
+  color: var(--ef-text-muted);          /* Gris */
+  margin-bottom: 0.75rem;              /* Espace avant le prix */
+}
+
+/* --- Prix du billet --- */
+.ef-ticket-card .ticket-price {
+  font-size: 2.6rem;                    /* Très grande taille pour impact */
+  font-weight: 700;                     /* Très gras */
+  color: var(--ef-primary);             /* Couleur principale */
+  line-height: 1;                       /* Ligne serrée pour le prix */
+  margin-bottom: 0.3rem;               /* Espace sous le prix */
+}
+
+/* --- Symbole monétaire en exposant --- */
+.ef-ticket-card .ticket-price sup {
+  font-size: 1.2rem;                    /* Plus petit que le montant */
+  font-weight: 600;                     /* Semi-gras */
+  vertical-align: top;                  /* Aligné en haut */
+  margin-top: 0.4rem;                   /* Correction verticale */
+}
+
+/* --- Description courte du type de billet --- */
+.ef-ticket-card .ticket-desc {
+  font-size: 0.86rem;                   /* Petit texte */
+  color: var(--ef-text-muted);          /* Gris */
+  margin: 0.75rem 0 1rem;              /* Marges verticales équilibrées */
+  line-height: 1.5;                     /* Hauteur de ligne confortable */
+}
+
+/* --- Séparateur entre description et liste d'avantages --- */
+.ef-ticket-card hr {
+  border-color: var(--ef-border);      /* Couleur de bordure */
+  margin: 0.5rem 0 1.1rem;            /* Marges verticales */
+  opacity: 1;                           /* Forcer l'opacité (Bootstrap la réduit) */
+}
+
+/* --- Liste des avantages inclus dans le billet --- */
+.ef-ticket-features {
+  list-style: none;                     /* Supprime les puces */
+  padding: 0;                           /* Supprime le décalage */
+  margin-bottom: 1.75rem;              /* Espace avant le bouton */
+  flex: 1;                              /* Prend l'espace disponible (bouton en bas) */
+}
+
+/* --- Élément d'avantage du billet --- */
+.ef-ticket-features li {
+  display: flex;                        /* Flexbox pour icône + texte */
+  align-items: center;                  /* Alignement vertical */
+  gap: 0.6rem;                          /* Espace entre icône et texte */
+  font-size: 0.86rem;                   /* Petit texte */
+  margin-bottom: 0.65rem;              /* Espace entre les éléments */
+}
+
+/* --- Icône verte : avantage inclus --- */
+.ef-ticket-features .feat-icon.included {
+  color: var(--ef-accent);             /* Vert teal */
+  font-size: 1rem;                      /* Taille de l'icône */
+}
+
+/* --- Icône grise : avantage non inclus --- */
+.ef-ticket-features .feat-icon.excluded {
+  color: #bdc3c7;                       /* Gris clair */
+  font-size: 1rem;                      /* Taille de l'icône */
+}
+
+/* --- Texte d'un avantage non inclus (barré et grisé) --- */
+.ef-ticket-features .text-excluded {
+  color: #bdc3c7;                       /* Gris clair */
+  text-decoration: line-through;        /* Texte barré */
+}
+
+/* ================================================================ */
+/* UTILITAIRES — Classes réutilisables                               */
+/* ================================================================ */
+
+/* --- Bouton principal de l'application (couleur accent) --- */
+.btn-ef-accent {
+  background-color: var(--ef-accent);  /* Fond teal */
+  border-color: var(--ef-accent);      /* Bordure teal */
+  color: white;                         /* Texte blanc */
+  font-weight: 600;                     /* Semi-gras */
+  border-radius: 8px;                   /* Coins arrondis */
+  padding: 0.5rem 1.3rem;             /* Padding interne confortable */
+  transition: all var(--ef-transition); /* Transition douce */
+}
+
+/* --- Bouton accent au survol --- */
+.btn-ef-accent:hover {
+  background-color: var(--ef-accent-hover); /* Teal plus foncé */
+  border-color: var(--ef-accent-hover);     /* Bordure assortie */
+  color: white;                             /* Texte blanc */
+  transform: translateY(-2px);             /* Légère élévation */
+  box-shadow: var(--ef-shadow-sm);          /* Ombre légère */
+}
+
+/* --- Bouton outline accent --- */
+.btn-ef-outline {
+  background: transparent;             /* Fond transparent */
+  border: 2px solid var(--ef-accent);  /* Bordure teal épaisse */
+  color: var(--ef-accent);             /* Texte teal */
+  font-weight: 600;                     /* Semi-gras */
+  border-radius: 8px;                   /* Coins arrondis */
+  padding: 0.5rem 1.3rem;             /* Padding interne */
+  transition: all var(--ef-transition); /* Transition douce */
+}
+
+/* --- Bouton outline accent au survol --- */
+.btn-ef-outline:hover {
+  background: var(--ef-accent);         /* Fond teal au survol */
+  color: white;                         /* Texte blanc au survol */
+}
+
+/* --- Étiquette de section (petit badge au-dessus d'un titre) --- */
+.section-tag {
+  display: inline-flex;                 /* Inline flex pour adapter au contenu */
+  align-items: center;                  /* Alignement vertical */
+  gap: 0.4rem;                          /* Espace entre icône et texte */
+  font-size: 0.75rem;                   /* Très petit */
+  font-weight: 600;                     /* Gras */
+  text-transform: uppercase;           /* Majuscules */
+  letter-spacing: 0.1em;               /* Espacement */
+  color: var(--ef-accent);             /* Couleur teal */
+  background: rgba(24, 188, 156, 0.1); /* Fond teal très transparent */
+  padding: 0.3rem 0.85rem;            /* Padding interne */
+  border-radius: 50px;                  /* Forme pilule */
+  margin-bottom: 0.75rem;              /* Espace avant le titre */
+}
+
+/* --- Titre de grande section --- */
+.section-title {
+  font-size: 1.75rem;                   /* Taille de titre de section */
+  font-weight: 700;                     /* Très gras */
+  color: var(--ef-primary);             /* Couleur principale */
+  margin-bottom: 0.5rem;               /* Espace avant le sous-titre */
+}
+
+/* --- Sous-titre de section --- */
+.section-subtitle {
+  font-size: 1rem;                      /* Taille normale */
+  color: var(--ef-text-muted);          /* Gris */
+  margin-bottom: 2.5rem;               /* Espace avant le contenu */
+}
+
+/* --- Conteneur de démo d'un composant --- */
+.component-demo {
+  margin-bottom: 3rem;                  /* Espace entre les démos */
+}
+
+/* --- Lien vers la page d'index --- */
+.back-to-kit {
+  display: inline-flex;                 /* Inline flex */
+  align-items: center;                  /* Alignement vertical */
+  gap: 0.4rem;                          /* Espace entre icône et texte */
+  color: var(--ef-accent);             /* Couleur teal */
+  text-decoration: none;               /* Pas de soulignement */
+  font-size: 0.85rem;                   /* Petit texte */
+  font-weight: 500;                     /* Medium */
+  margin-bottom: 1.5rem;               /* Espace sous le lien */
+  transition: gap var(--ef-transition); /* Animation sur l'espace */
+}
+
+/* --- Lien retour au survol --- */
+.back-to-kit:hover {
+  gap: 0.6rem;                          /* L'espace augmente au survol pour effet de flèche */
+  color: var(--ef-accent-hover);        /* Couleur plus foncée */
+}
